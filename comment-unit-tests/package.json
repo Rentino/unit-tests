@@ -1,0 +1,11 @@
+{
+  "name": "rentino-comment-unit-tests",
+  "private": true,
+  "scripts": {
+    "test": "node ../backend/node_modules/jest/bin/jest.js --config jest.config.cjs --runInBand --no-cache"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "10.4.1",
+    "jsdom": "26.1.0"
+  }
+}
