@@ -1,0 +1,549 @@
+{
+  "file": "backend/src/common/utils/json.ts",
+  "sourceHash": "d737fc1601f08d8f2ac88c6eaaccd7c7835454e1747dfb6b7c6bfe0c7d1ca735",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        15
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        22
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "serializes gear for the public frontend without provider email and flattens specifications",
+      "testLine": 27,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "includes archived listings and provider email in the admin list",
+      "testLine": 44,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "adjusts available stock when stock changes to 7",
+      "testLine": 67,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "adjusts available stock when stock changes to 4",
+      "testLine": 67,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "adjusts available stock when stock changes to 1",
+      "testLine": 67,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        15
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "formats a specification value using its scalar display contract",
+      "testLine": 74,
+      "observedLines": [
+        9,
+        13,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "maps sort price-asc and page metadata to the public query",
+      "testLine": 68,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "maps sort price-desc and page metadata to the public query",
+      "testLine": 68,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "maps sort rating and page metadata to the public query",
+      "testLine": 68,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "maps sort recommended and page metadata to the public query",
+      "testLine": 68,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "maps sort newest and page metadata to the public query",
+      "testLine": 68,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "maps sort undefined and page metadata to the public query",
+      "testLine": 68,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "uses the minimum zero price filter",
+      "testLine": 93,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "uses the maximum only price filter",
+      "testLine": 93,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "uses the closed range price filter",
+      "testLine": 93,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "resolves the category identifier cameras",
+      "testLine": 118,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "resolves the category identifier 96e18c02-4fdf-4b71-8bce-6a104d021a04",
+      "testLine": 118,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "constrains a provider list with includeInactive=undefined",
+      "testLine": 145,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "constrains a provider list with includeInactive=false",
+      "testLine": 145,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "looks up canon-r6 and includes related gear and public reviews",
+      "testLine": 162,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "looks up 96e18c02-4fdf-4b71-8bce-6a104d021a04 and includes related gear and public reviews",
+      "testLine": 162,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "creates with both scalars and empty specifications",
+      "testLine": 235,
+      "observedLines": [
+        9,
+        13,
+        15,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "applies only supplied fields and connects the replacement category",
+      "testLine": 265,
+      "observedLines": [
+        9,
+        13,
+        15,
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "admin update honors isActive=true",
+      "testLine": 329,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "admin update honors isActive=false",
+      "testLine": 329,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "admin update honors isActive=undefined",
+      "testLine": 329,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "requests homepage gear, categories and public posts and renders their response data",
+      "testLine": 34,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "prefers live gear details over a demo listing with the same slug",
+      "testLine": 101,
+      "observedLines": [
+        9,
+        13,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "file": "backend/src/gear/provider-gear.controller.ts",
+  "sourceHash": "c2f46a9280776c41772fbd060c24a8c05699e335dfe463281a2fb4cb4cae29fb",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "passes provider identity to findAll via findForProvider 0",
+      "testLine": 16,
+      "observedLines": [
+        31,
+        36
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "passes provider identity to create via create 1",
+      "testLine": 16,
+      "observedLines": [
+        31,
+        43
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "passes provider identity to update via update 2",
+      "testLine": 16,
+      "observedLines": [
+        31,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "passes provider identity to remove via remove 3",
+      "testLine": 16,
+      "observedLines": [
+        31,
+        63
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "passes provider identity to remove via remove 4",
+      "testLine": 16,
+      "observedLines": [
+        31,
+        63
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "preserves a service rejection during create",
+      "testLine": 64,
+      "observedLines": [
+        31,
+        43
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "preserves a service rejection during update",
+      "testLine": 64,
+      "observedLines": [
+        31,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "preserves a service rejection during remove",
+      "testLine": 64,
+      "observedLines": [
+        31,
+        63
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "passes provider identity to findAll via findForProvider 0",
+      "testLine": 16,
+      "observedLines": [
+        31,
+        36
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "passes provider identity to create via create 1",
+      "testLine": 16,
+      "observedLines": [
+        31,
+        43
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "passes provider identity to update via update 2",
+      "testLine": 16,
+      "observedLines": [
+        31,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "passes provider identity to remove via remove 3",
+      "testLine": 16,
+      "observedLines": [
+        31,
+        63
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "passes provider identity to remove via remove 4",
+      "testLine": 16,
+      "observedLines": [
+        31,
+        63
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "preserves a service rejection during create",
+      "testLine": 64,
+      "observedLines": [
+        31,
+        43
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "preserves a service rejection during update",
+      "testLine": 64,
+      "observedLines": [
+        31,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/provider-gear.controller.test.cjs",
+      "test": "preserves a service rejection during remove",
+      "testLine": 64,
+      "observedLines": [
+        31,
+        63
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

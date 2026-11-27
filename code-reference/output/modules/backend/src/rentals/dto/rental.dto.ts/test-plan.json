@@ -1,0 +1,497 @@
+{
+  "file": "backend/src/rentals/dto/rental.dto.ts",
+  "sourceHash": "9a08435104025b9400b83165917a636f8288afe3947110a1d6ed518d4467ad5c",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "accepts rental items with canonical ID and default quantity",
+      "testLine": 18,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "accepts rental items with alias and maximum quantity",
+      "testLine": 18,
+      "observedLines": [
+        32,
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "accepts rental items with two items with different quantities",
+      "testLine": 18,
+      "observedLines": [
+        32,
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field startDate 0",
+      "testLine": 38,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field endDate 1",
+      "testLine": 38,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field notes 2",
+      "testLine": 38,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field notes 3",
+      "testLine": 38,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field items 4",
+      "testLine": 38,
+      "observedLines": [
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field items 5",
+      "testLine": 38,
+      "observedLines": [
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "reports the invalid gearItemId field on a nested item 0",
+      "testLine": 54,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "reports the invalid gearId field on a nested item 1",
+      "testLine": 54,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "reports the invalid quantity field on a nested item 2",
+      "testLine": 54,
+      "observedLines": [
+        32,
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "reports the invalid quantity field on a nested item 3",
+      "testLine": 54,
+      "observedLines": [
+        32,
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "reports the invalid quantity field on a nested item 4",
+      "testLine": 54,
+      "observedLines": [
+        32,
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "validates CONFIRMED as a user-driven transition",
+      "testLine": 80,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "validates PICKED_UP as a user-driven transition",
+      "testLine": 80,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "validates RETURNED as a user-driven transition",
+      "testLine": 80,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "validates CANCELLED as a user-driven transition",
+      "testLine": 80,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "validates PLACED as a user-driven transition",
+      "testLine": 80,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "validates PAID as a user-driven transition",
+      "testLine": 80,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "validates unknown as a user-driven transition",
+      "testLine": 80,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "accepts defaults for the admin rental query",
+      "testLine": 97,
+      "observedLines": [
+        82,
+        90,
+        103
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "accepts the largest page size for the admin rental query",
+      "testLine": 97,
+      "observedLines": [
+        79,
+        82,
+        86,
+        90,
+        103
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid admin query field page 0",
+      "testLine": 112,
+      "observedLines": [
+        79,
+        82,
+        90
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid admin query field limit 1",
+      "testLine": 112,
+      "observedLines": [
+        82,
+        86,
+        90
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid admin query field limit 2",
+      "testLine": 112,
+      "observedLines": [
+        82,
+        86,
+        90
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid admin query field status 3",
+      "testLine": 112,
+      "observedLines": [
+        82,
+        90
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid admin query field customerId 4",
+      "testLine": 112,
+      "observedLines": [
+        82,
+        90
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "accepts rental items with canonical ID and default quantity",
+      "testLine": 18,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "accepts rental items with alias and maximum quantity",
+      "testLine": 18,
+      "observedLines": [
+        32,
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "accepts rental items with two items with different quantities",
+      "testLine": 18,
+      "observedLines": [
+        32,
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field startDate 0",
+      "testLine": 38,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field endDate 1",
+      "testLine": 38,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field notes 2",
+      "testLine": 38,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field notes 3",
+      "testLine": 38,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field items 4",
+      "testLine": 38,
+      "observedLines": [
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid rental field items 5",
+      "testLine": 38,
+      "observedLines": [
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "reports the invalid gearItemId field on a nested item 0",
+      "testLine": 54,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "reports the invalid gearId field on a nested item 1",
+      "testLine": 54,
+      "observedLines": [
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "reports the invalid quantity field on a nested item 2",
+      "testLine": 54,
+      "observedLines": [
+        32,
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "reports the invalid quantity field on a nested item 3",
+      "testLine": 54,
+      "observedLines": [
+        32,
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "reports the invalid quantity field on a nested item 4",
+      "testLine": 54,
+      "observedLines": [
+        32,
+        36,
+        58
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "accepts defaults for the admin rental query",
+      "testLine": 97,
+      "observedLines": [
+        82,
+        90,
+        103
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "accepts the largest page size for the admin rental query",
+      "testLine": 97,
+      "observedLines": [
+        79,
+        82,
+        86,
+        90,
+        103
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid admin query field page 0",
+      "testLine": 112,
+      "observedLines": [
+        79,
+        82,
+        90
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid admin query field limit 1",
+      "testLine": 112,
+      "observedLines": [
+        82,
+        86,
+        90
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid admin query field limit 2",
+      "testLine": 112,
+      "observedLines": [
+        82,
+        86,
+        90
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid admin query field status 3",
+      "testLine": 112,
+      "observedLines": [
+        82,
+        90
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rental.dto.test.cjs",
+      "test": "rejects invalid admin query field customerId 4",
+      "testLine": 112,
+      "observedLines": [
+        82,
+        90
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

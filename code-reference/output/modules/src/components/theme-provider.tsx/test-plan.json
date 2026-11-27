@@ -1,0 +1,461 @@
+{
+  "file": "src/components/theme-provider.tsx",
+  "sourceHash": "04723f27ec1b54139f6dee7de05df9c881e4b5559e31209754bfd1fa176baa29",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme null and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        22,
+        23,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"corrupted\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        22,
+        23,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"light\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        22,
+        23,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"dark\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        22,
+        23,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-shell.test.cjs",
+      "test": "highlights the matching sidebar and public links on /dashboard/customer/orders",
+      "testLine": 48,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-shell.test.cjs",
+      "test": "highlights the matching sidebar and public links on /dashboard/customer/orders/history",
+      "testLine": 48,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-shell.test.cjs",
+      "test": "highlights the matching sidebar and public links on /dashboard/customer/orders-archive",
+      "testLine": 48,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-shell.test.cjs",
+      "test": "highlights the matching sidebar and public links on /",
+      "testLine": 48,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-shell.test.cjs",
+      "test": "highlights the matching sidebar and public links on /gear/speaker",
+      "testLine": 48,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-shell.test.cjs",
+      "test": "opens the provider account menu from the keyboard",
+      "testLine": 80,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-shell.test.cjs",
+      "test": "opens the admin account menu from the keyboard",
+      "testLine": 80,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-shell.test.cjs",
+      "test": "opens the guest account menu from the keyboard",
+      "testLine": 80,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-shell.test.cjs",
+      "test": "waits for sign-out before navigating from the sidebar",
+      "testLine": 117,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-shell.test.cjs",
+      "test": "waits for sign-out before navigating from the account menu",
+      "testLine": 117,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "shows ورود on desktop and in the open mobile menu for guests",
+      "testLine": 35,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "shows شروع کنید on desktop and in the open mobile menu for guests",
+      "testLine": 35,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "offers the CUSTOMER role links and closes mobile navigation after a link click",
+      "testLine": 63,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "offers the PROVIDER role links and closes mobile navigation after a link click",
+      "testLine": 63,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "offers the ADMIN role links and closes mobile navigation after a link click",
+      "testLine": 63,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme null and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        22,
+        23,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"corrupted\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        22,
+        23,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"light\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        22,
+        23,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"dark\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        22,
+        23,
+        26,
+        30,
+        31,
+        32
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

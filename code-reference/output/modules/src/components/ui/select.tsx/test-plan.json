@@ -1,0 +1,112 @@
+{
+  "file": "src/components/ui/select.tsx",
+  "sourceHash": "41af121fc13f630e6bc9dfce9e9dc6abf3212edc7a1453a028b1c37e5d7e8150",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/select.test.cjs",
+      "test": "selects Lens from the keyboard and returns focus",
+      "testLine": 68,
+      "observedLines": [
+        15,
+        35,
+        56,
+        78,
+        86
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/select.test.cjs",
+      "test": "selects Flash from the keyboard and returns focus",
+      "testLine": 68,
+      "observedLines": [
+        15,
+        35,
+        56,
+        78,
+        86
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/select.test.cjs",
+      "test": "ignores Enter while the select is disabled",
+      "testLine": 89,
+      "observedLines": [
+        15,
+        35,
+        56,
+        78,
+        86
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/select.test.cjs",
+      "test": "ignores ArrowDown while the select is disabled",
+      "testLine": 89,
+      "observedLines": [
+        15,
+        35,
+        56,
+        78,
+        86
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/select.test.cjs",
+      "test": "selects Lens from the keyboard and returns focus",
+      "testLine": 68,
+      "observedLines": [
+        15,
+        35,
+        56,
+        78,
+        86
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/select.test.cjs",
+      "test": "selects Flash from the keyboard and returns focus",
+      "testLine": 68,
+      "observedLines": [
+        15,
+        35,
+        56,
+        78,
+        86
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/select.test.cjs",
+      "test": "ignores Enter while the select is disabled",
+      "testLine": 89,
+      "observedLines": [
+        15,
+        35,
+        56,
+        78,
+        86
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/select.test.cjs",
+      "test": "ignores ArrowDown while the select is disabled",
+      "testLine": 89,
+      "observedLines": [
+        15,
+        35,
+        56,
+        78,
+        86
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

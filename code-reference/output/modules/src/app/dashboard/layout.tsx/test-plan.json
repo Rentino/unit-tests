@@ -1,0 +1,498 @@
+{
+  "file": "src/app/dashboard/layout.tsx",
+  "sourceHash": "389f12feaf11deebf751877066d088a4feaaba94e1699813b50846ce18870278",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "waits for auth to settle before showing or redirecting 0",
+      "testLine": 24,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        20,
+        53,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "waits for auth to settle before showing or redirecting 1",
+      "testLine": 24,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        20,
+        53,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "visiting /dashboard/customer as a guest preserves the return path",
+      "testLine": 35,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        24,
+        26,
+        53,
+        61,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "visiting /dashboard/provider/gear as a guest preserves the return path",
+      "testLine": 35,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        24,
+        26,
+        53,
+        61,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "visiting /dashboard/admin/users as a guest preserves the return path",
+      "testLine": 35,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        24,
+        26,
+        53,
+        61,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "shows /dashboard/customer/orders when allowed for CUSTOMER",
+      "testLine": 49,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        32,
+        38,
+        45,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "shows /dashboard/provider/gear when allowed for PROVIDER",
+      "testLine": 49,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        38,
+        39,
+        45,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "shows /dashboard/admin/users when allowed for ADMIN",
+      "testLine": 49,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        38,
+        45,
+        46,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "shows /dashboard when allowed for CUSTOMER",
+      "testLine": 49,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        38,
+        45,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "routes visitors from /dashboard/customer/orders to their own dashboard when role is PROVIDER",
+      "testLine": 62,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        32,
+        33,
+        34,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "routes visitors from /dashboard/provider/gear to their own dashboard when role is ADMIN",
+      "testLine": 62,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        38,
+        39,
+        40,
+        41,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "routes visitors from /dashboard/admin/users to their own dashboard when role is CUSTOMER",
+      "testLine": 62,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        38,
+        45,
+        46,
+        47,
+        48,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "waits for auth to settle before showing or redirecting 0",
+      "testLine": 24,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        20,
+        53,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "waits for auth to settle before showing or redirecting 1",
+      "testLine": 24,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        20,
+        53,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "visiting /dashboard/customer as a guest preserves the return path",
+      "testLine": 35,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        24,
+        26,
+        53,
+        61,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "visiting /dashboard/provider/gear as a guest preserves the return path",
+      "testLine": 35,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        24,
+        26,
+        53,
+        61,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "visiting /dashboard/admin/users as a guest preserves the return path",
+      "testLine": 35,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        24,
+        26,
+        53,
+        61,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "shows /dashboard/customer/orders when allowed for CUSTOMER",
+      "testLine": 49,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        32,
+        38,
+        45,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "shows /dashboard/provider/gear when allowed for PROVIDER",
+      "testLine": 49,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        38,
+        39,
+        45,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "shows /dashboard/admin/users when allowed for ADMIN",
+      "testLine": 49,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        38,
+        45,
+        46,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "shows /dashboard when allowed for CUSTOMER",
+      "testLine": 49,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        38,
+        45,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "routes visitors from /dashboard/customer/orders to their own dashboard when role is PROVIDER",
+      "testLine": 62,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        32,
+        33,
+        34,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "routes visitors from /dashboard/provider/gear to their own dashboard when role is ADMIN",
+      "testLine": 62,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        38,
+        39,
+        40,
+        41,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/dashboard-layout.test.cjs",
+      "test": "routes visitors from /dashboard/admin/users to their own dashboard when role is CUSTOMER",
+      "testLine": 62,
+      "observedLines": [
+        13,
+        15,
+        16,
+        18,
+        19,
+        23,
+        29,
+        31,
+        38,
+        45,
+        46,
+        47,
+        48,
+        53,
+        61,
+        65
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

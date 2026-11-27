@@ -1,0 +1,56 @@
+{
+  "file": "backend/src/payments/simulated-gateway.ts",
+  "sourceHash": "a504f5477eea3e56de8d7fd370a2acca981a2092a36ad087151ee3b0b4d82fa7",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/rentals-and-payments.test.cjs",
+      "test": "labels the simulated gateway and uses same-origin form actions",
+      "testLine": 334,
+      "observedLines": [
+        10,
+        19,
+        28,
+        30
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/payments/payments.controller.test.cjs",
+      "test": "renders PENDING simulation HTML and the allowed actions",
+      "testLine": 61,
+      "observedLines": [
+        10,
+        19,
+        28,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/payments/payments.controller.test.cjs",
+      "test": "renders COMPLETED simulation HTML and the allowed actions",
+      "testLine": 61,
+      "observedLines": [
+        10,
+        19,
+        28,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals-and-payments.test.cjs",
+      "test": "labels the simulated gateway and uses same-origin form actions",
+      "testLine": 334,
+      "observedLines": [
+        10,
+        19,
+        28,
+        30
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

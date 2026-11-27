@@ -1,0 +1,42 @@
+{
+  "file": "backend/src/common/guards/roles.guard.ts",
+  "sourceHash": "9fe050f2878231a76c1c5893ad7b016614ed04a4f79c0b2769c8264da4f8ed7f",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "rejects guests and enforces roles declared on a handler",
+      "testLine": 310,
+      "observedLines": [
+        15,
+        18,
+        23,
+        24,
+        27,
+        28,
+        30,
+        31,
+        34
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "rejects guests and enforces roles declared on a handler",
+      "testLine": 310,
+      "observedLines": [
+        15,
+        18,
+        23,
+        24,
+        27,
+        28,
+        30,
+        31,
+        34
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

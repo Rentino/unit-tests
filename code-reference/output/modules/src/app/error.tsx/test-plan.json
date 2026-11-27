@@ -1,0 +1,52 @@
+{
+  "file": "src/app/error.tsx",
+  "sourceHash": "86966903e47c9d9eeb2f2ebe70bc7761baafbdb27fdbb347ea33da1191378644",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/global-error.test.cjs",
+      "test": "logs and recovers from the route error with digest undefined",
+      "testLine": 7,
+      "observedLines": [
+        15,
+        16,
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/global-error.test.cjs",
+      "test": "logs and recovers from the route error with digest \"ref-239\"",
+      "testLine": 7,
+      "observedLines": [
+        15,
+        16,
+        19
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/global-error.test.cjs",
+      "test": "logs and recovers from the route error with digest undefined",
+      "testLine": 7,
+      "observedLines": [
+        15,
+        16,
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/global-error.test.cjs",
+      "test": "logs and recovers from the route error with digest \"ref-239\"",
+      "testLine": 7,
+      "observedLines": [
+        15,
+        16,
+        19
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

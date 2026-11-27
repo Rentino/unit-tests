@@ -1,0 +1,398 @@
+{
+  "file": "src/components/ui/dialog.tsx",
+  "sourceHash": "a4c0b3fdfc66f7422b042c8873c1a6f1719966755cdbbb484dabea5ade7d73e0",
+  "direct": [],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "keeps an editable dialog open when post fails 0",
+      "testLine": 39,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "keeps an editable dialog open when put fails 1",
+      "testLine": 39,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "keeps an editable dialog open when post fails 2",
+      "testLine": 39,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "keeps an editable dialog open when put fails 3",
+      "testLine": 39,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "rejects a name that only contains spaces",
+      "testLine": 67,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "preserves the category on delete failure and permits retry 0",
+      "testLine": 75,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "preserves the category on delete failure and permits retry 1",
+      "testLine": 75,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "preserves the category on delete failure and permits retry 2",
+      "testLine": 75,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "reads the category list from a array response",
+      "testLine": 38,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "reads the category list from a envelope response",
+      "testLine": 38,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "uses the demo categories when the API is offline",
+      "testLine": 47,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "edits a category using the server response",
+      "testLine": 53,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "edits a category using the empty response",
+      "testLine": 53,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "creates a category and handles a returned category",
+      "testLine": 75,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "creates a category and handles a unexpected response",
+      "testLine": 75,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "removes the category after the user confirms deletion",
+      "testLine": 99,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboards.test.cjs",
+      "test": "renders fixture values in the customer orders when the API is offline",
+      "testLine": 88,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "renders provided or fallback stock, image and brand data 0",
+      "testLine": 49,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "renders provided or fallback stock, image and brand data 1",
+      "testLine": 49,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "offers to add a first listing for an empty inventory 0",
+      "testLine": 74,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "offers to add a first listing for an empty inventory 1",
+      "testLine": 74,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "shows demo inventory if listing fetch fails 0",
+      "testLine": 88,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "shows demo inventory if listing fetch fails 1",
+      "testLine": 88,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "keeps the item on cancellation and removes it after a successful confirmation",
+      "testLine": 97,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59,
+        67
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "keeps the item and confirmation available after a failed delete 0",
+      "testLine": 112,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59,
+        67
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "keeps the item and confirmation available after a failed delete 1",
+      "testLine": 112,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59,
+        67
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/customer-reviews.test.cjs",
+      "test": "does not let a PLACED order be reviewed or paid again",
+      "testLine": 59,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/customer-reviews.test.cjs",
+      "test": "does not let a PAID order be reviewed or paid again",
+      "testLine": 59,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/customer-reviews.test.cjs",
+      "test": "does not let a CANCELLED order be reviewed or paid again",
+      "testLine": 59,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/customer-reviews.test.cjs",
+      "test": "shows the payment route for a confirmed rental",
+      "testLine": 69,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/customer-reviews.test.cjs",
+      "test": "disables review submission with a short or padded comment 0",
+      "testLine": 77,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59,
+        67
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/customer-reviews.test.cjs",
+      "test": "disables review submission with a short or padded comment 1",
+      "testLine": 77,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59,
+        67
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/customer-reviews.test.cjs",
+      "test": "posts one review per item with the chosen rating and trimmed comment",
+      "testLine": 88,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59,
+        67
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/customer-reviews.test.cjs",
+      "test": "keeps a failed review in the dialog and permits retry 0",
+      "testLine": 125,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59,
+        67
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/customer-reviews.test.cjs",
+      "test": "keeps a failed review in the dialog and permits retry 1",
+      "testLine": 125,
+      "observedLines": [
+        16,
+        28,
+        49,
+        52,
+        59,
+        67
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "file": "backend/src/common/interceptors/transform.interceptor.ts",
+  "sourceHash": "371db386cb74681c5077e5a4fac6dc36e5f8bc337896620a0ced33914fe3bc50",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "wraps ordinary and paginated results, honors custom messages, and passes raw responses through",
+      "testLine": 178,
+      "observedLines": [
+        33,
+        39,
+        43,
+        46,
+        50,
+        55,
+        57,
+        58,
+        66
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "wraps ordinary and paginated results, honors custom messages, and passes raw responses through",
+      "testLine": 178,
+      "observedLines": [
+        33,
+        39,
+        43,
+        46,
+        50,
+        55,
+        57,
+        58,
+        66
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

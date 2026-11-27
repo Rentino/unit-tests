@@ -1,0 +1,14 @@
+{
+  "file": "src/app/globals.css",
+  "sourceHash": "aad8be2005816bf6d72f0f58c88af5891fda84ecbcb75a9aa59164634b8a2302",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/demo-and-styles.test.cjs",
+      "test": "keeps Persian chip labels free of forced casing and letter spacing",
+      "testLine": 25,
+      "observedLines": [],
+      "expectedFailure": false
+    }
+  ],
+  "observed": []
+}

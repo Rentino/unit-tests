@@ -1,0 +1,439 @@
+{
+  "file": "src/components/ui/separator.tsx",
+  "sourceHash": "3a1c6949ab662615c5e16906ca9d4cb1c6ee46d420f6a5a4e7350a4121ae844f",
+  "direct": [],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=null and role=CUSTOMER",
+      "testLine": 79,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=/gear/camera and role=PROVIDER",
+      "testLine": 79,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=https://example.test/path and role=ADMIN",
+      "testLine": 79,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "shows the password-login error and permits a corrected retry: ApiRequestError: Incorrect password\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\browser\\auth\\login-page.test.cjs:98:4)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34) {\n  status: 401,\n  errors: undefined\n}",
+      "testLine": 97,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "shows the password-login error and permits a corrected retry: TypeError: Network error\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\browser\\auth\\login-page.test.cjs:100:5)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 97,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "rejects invalid form inputs locally 0",
+      "testLine": 118,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "rejects invalid form inputs locally 1",
+      "testLine": 118,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button مشتری sets role CUSTOMER and navigates",
+      "testLine": 132,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button تأمین‌کننده sets role PROVIDER and navigates",
+      "testLine": 132,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button مدیر sets role ADMIN and navigates",
+      "testLine": 132,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "passes a Google credential and honors next=null",
+      "testLine": 147,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "passes a Google credential and honors next=/gear/another",
+      "testLine": 147,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "reports a widget error for Google without credential",
+      "testLine": 158,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "reports a widget error for Google widget failed",
+      "testLine": 158,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 0",
+      "testLine": 172,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 1",
+      "testLine": 172,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 2",
+      "testLine": 172,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "hides the Google widget when no client ID is configured",
+      "testLine": 185,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "finds the requested rental in a direct array",
+      "testLine": 44,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "finds the requested rental in a envelope",
+      "testLine": 44,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "finds the requested rental in a nested envelope",
+      "testLine": 44,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "shows the matching local rental when the backend fails",
+      "testLine": 55,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "follows the redirect URL supplied in the direct response",
+      "testLine": 72,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "follows the redirect URL supplied in the envelope",
+      "testLine": 72,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "reports a missing payment redirect URL",
+      "testLine": 97,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-errors.test.cjs",
+      "test": "handles payment creation failure and resumes on a second click 0",
+      "testLine": 47,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-errors.test.cjs",
+      "test": "handles payment creation failure and resumes on a second click 1",
+      "testLine": 47,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-errors.test.cjs",
+      "test": "handles payment creation failure and resumes on a second click 2",
+      "testLine": 47,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-errors.test.cjs",
+      "test": "reports an unavailable non-demo rental when loading fails 0",
+      "testLine": 67,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-errors.test.cjs",
+      "test": "reports an unavailable non-demo rental when loading fails 1",
+      "testLine": 67,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "summarizes a rental with one named item with an image and requires a payment choice",
+      "testLine": 62,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "summarizes a rental with two named items and requires a payment choice",
+      "testLine": 62,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "summarizes a rental with no items and requires a payment choice",
+      "testLine": 62,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "summarizes a rental with an unnamed item and requires a payment choice",
+      "testLine": 62,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "uses the demo by ID and then reaches the Next not-found boundary for no matching ID",
+      "testLine": 93,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "uses the demo by ID and then reaches the Next not-found boundary for malformed nested data",
+      "testLine": 93,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "keeps checkout available after receiving a null payload instead of a redirect",
+      "testLine": 110,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "keeps checkout available after receiving a string payload instead of a redirect",
+      "testLine": 110,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "keeps checkout available after receiving a null nested data instead of a redirect",
+      "testLine": 110,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "renders live details with populated related gear and reviews",
+      "testLine": 36,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "renders live details with empty optional collections",
+      "testLine": 36,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a failed listing request",
+      "testLine": 71,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a no matching slug",
+      "testLine": 71,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a invalid list payload",
+      "testLine": 71,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a failed detail request",
+      "testLine": 71,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a invalid detail payload",
+      "testLine": 71,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "renders the demo listing when gear details are unavailable and returns 404 for unknown slugs",
+      "testLine": 90,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "prefers live gear details over a demo listing with the same slug",
+      "testLine": 101,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

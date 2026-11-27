@@ -1,0 +1,210 @@
+{
+  "file": "backend/src/rentals/availability.ts",
+  "sourceHash": "de9efc0bd462b4ad7b269b873f6a675e7cd235149ab1fb9ec1af661b72a40285",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/rentals-and-payments.test.cjs",
+      "test": "recomputes stock of five with 3 reserved units to 2",
+      "testLine": 60,
+      "observedLines": [
+        16,
+        17,
+        21,
+        22,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals-and-payments.test.cjs",
+      "test": "recomputes stock of five with null reserved units to 5",
+      "testLine": 60,
+      "observedLines": [
+        16,
+        17,
+        21,
+        22,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals-and-payments.test.cjs",
+      "test": "recomputes stock of five with 6 reserved units to 0",
+      "testLine": 60,
+      "observedLines": [
+        16,
+        17,
+        21,
+        22,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/payments/payments.service.test.cjs",
+      "test": "settles a PLACED rental and prevents duplicate settlement on retry",
+      "testLine": 156,
+      "observedLines": [
+        16,
+        17,
+        21,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/payments/payments.service.test.cjs",
+      "test": "settles a CONFIRMED rental and prevents duplicate settlement on retry",
+      "testLine": 156,
+      "observedLines": [
+        16,
+        17,
+        21,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals-and-payments.test.cjs",
+      "test": "recomputes stock of five with 3 reserved units to 2",
+      "testLine": 60,
+      "observedLines": [
+        16,
+        17,
+        21,
+        22,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals-and-payments.test.cjs",
+      "test": "recomputes stock of five with null reserved units to 5",
+      "testLine": 60,
+      "observedLines": [
+        16,
+        17,
+        21,
+        22,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals-and-payments.test.cjs",
+      "test": "recomputes stock of five with 6 reserved units to 0",
+      "testLine": 60,
+      "observedLines": [
+        16,
+        17,
+        21,
+        22,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals-and-payments.test.cjs",
+      "test": "customer cancellation releases available stock",
+      "testLine": 200,
+      "observedLines": [
+        16,
+        17,
+        21,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals-and-payments.test.cjs",
+      "test": "completes a pending payment, marks the order paid, and recomputes stock",
+      "testLine": 278,
+      "observedLines": [
+        16,
+        17,
+        21,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rentals.service.test.cjs",
+      "test": "provider transitions writes PLACED to CONFIRMED for fully owned orders and refreshes availability",
+      "testLine": 140,
+      "observedLines": [
+        16,
+        17,
+        21,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rentals.service.test.cjs",
+      "test": "provider transitions writes CONFIRMED to CANCELLED for fully owned orders and refreshes availability",
+      "testLine": 140,
+      "observedLines": [
+        16,
+        17,
+        21,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rentals.service.test.cjs",
+      "test": "provider transitions writes PAID to PICKED_UP for fully owned orders and refreshes availability",
+      "testLine": 140,
+      "observedLines": [
+        16,
+        17,
+        21,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/rentals/rentals.service.test.cjs",
+      "test": "provider transitions writes PICKED_UP to RETURNED for fully owned orders and refreshes availability",
+      "testLine": 140,
+      "observedLines": [
+        16,
+        17,
+        21,
+        25,
+        33,
+        34
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

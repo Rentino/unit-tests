@@ -1,0 +1,456 @@
+{
+  "file": "backend/src/auth/auth.controller.ts",
+  "sourceHash": "ecaaf7084bfcaa5e3b0c04057a9461c5fa0211f9f85014f71a096b8c7d28c4d4",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/auth.test.cjs",
+      "test": "sets production auth cookies on login and clears them on logout",
+      "testLine": 124,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        74,
+        75,
+        76,
+        105,
+        107,
+        108,
+        109,
+        134,
+        141,
+        151,
+        152
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "register sets both cookies without exposing the tokens in the body",
+      "testLine": 28,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        61,
+        62,
+        63,
+        134,
+        141
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "login sets both cookies without exposing the tokens in the body",
+      "testLine": 28,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        74,
+        75,
+        76,
+        134,
+        141
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "refresh sets both cookies without exposing the tokens in the body",
+      "testLine": 28,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        89,
+        91,
+        95,
+        96,
+        97,
+        134,
+        141
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "refresh rejects a missing cookie before calling the service 0",
+      "testLine": 67,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        89,
+        91,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "refresh rejects a missing cookie before calling the service 1",
+      "testLine": 67,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        89,
+        91,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "refresh rejects a missing cookie before calling the service 2",
+      "testLine": 67,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        89,
+        91,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "register forwards the service error and issues no cookies",
+      "testLine": 79,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        61
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "login forwards the service error and issues no cookies",
+      "testLine": 79,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        74
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "refresh forwards the service error and issues no cookies",
+      "testLine": 79,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        89,
+        91,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "logout clears cookies with or without a token 0",
+      "testLine": 92,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        105,
+        107,
+        108,
+        109,
+        151,
+        152
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "logout clears cookies with or without a token 1",
+      "testLine": 92,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        105,
+        107,
+        108,
+        109,
+        151,
+        152
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "me requests only the authenticated user's profile",
+      "testLine": 108,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        117
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "google returns the not-implemented response configured by the controller",
+      "testLine": 114,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        126
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/auth.test.cjs",
+      "test": "sets production auth cookies on login and clears them on logout",
+      "testLine": 124,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        74,
+        75,
+        76,
+        105,
+        107,
+        108,
+        109,
+        134,
+        141,
+        151,
+        152
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "register sets both cookies without exposing the tokens in the body",
+      "testLine": 28,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        61,
+        62,
+        63,
+        134,
+        141
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "login sets both cookies without exposing the tokens in the body",
+      "testLine": 28,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        74,
+        75,
+        76,
+        134,
+        141
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "refresh sets both cookies without exposing the tokens in the body",
+      "testLine": 28,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        89,
+        91,
+        95,
+        96,
+        97,
+        134,
+        141
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "refresh rejects a missing cookie before calling the service 0",
+      "testLine": 67,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        89,
+        91,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "refresh rejects a missing cookie before calling the service 1",
+      "testLine": 67,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        89,
+        91,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "refresh rejects a missing cookie before calling the service 2",
+      "testLine": 67,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        89,
+        91,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "register forwards the service error and issues no cookies",
+      "testLine": 79,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        61
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "login forwards the service error and issues no cookies",
+      "testLine": 79,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        74
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "refresh forwards the service error and issues no cookies",
+      "testLine": 79,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        89,
+        91,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "logout clears cookies with or without a token 0",
+      "testLine": 92,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        105,
+        107,
+        108,
+        109,
+        151,
+        152
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "logout clears cookies with or without a token 1",
+      "testLine": 92,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        105,
+        107,
+        108,
+        109,
+        151,
+        152
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "me requests only the authenticated user's profile",
+      "testLine": 108,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        117
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.controller.test.cjs",
+      "test": "google returns the not-implemented response configured by the controller",
+      "testLine": 114,
+      "observedLines": [
+        42,
+        43,
+        44,
+        46,
+        126
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

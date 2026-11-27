@@ -1,0 +1,89 @@
+{
+  "file": "backend/src/reviews/review.serializer.ts",
+  "sourceHash": "9ce0a212e13e5976565f59735d45032209493ff2e79b49d9050374f8a3bf07bd",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "serializes a review with a frontend gear ID and customer summary",
+      "testLine": 171,
+      "observedLines": [
+        19
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "serializes a review with a frontend gear ID and customer summary",
+      "testLine": 171,
+      "observedLines": [
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "looks up canon-r6 and includes related gear and public reviews",
+      "testLine": 162,
+      "observedLines": [
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "looks up 96e18c02-4fdf-4b71-8bce-6a104d021a04 and includes related gear and public reviews",
+      "testLine": 162,
+      "observedLines": [
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/reviews/reviews.service.test.cjs",
+      "test": "creates an eligible review from the supplied ID shape 0",
+      "testLine": 80,
+      "observedLines": [
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/reviews/reviews.service.test.cjs",
+      "test": "creates an eligible review from the supplied ID shape 1",
+      "testLine": 80,
+      "observedLines": [
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/reviews/reviews.service.test.cjs",
+      "test": "creates an eligible review from the supplied ID shape 2",
+      "testLine": 80,
+      "observedLines": [
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/reviews/reviews.service.test.cjs",
+      "test": "findByGear applies pagination and exposes only public review data",
+      "testLine": 123,
+      "observedLines": [
+        19
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/reviews/reviews.service.test.cjs",
+      "test": "listAll applies pagination and exposes only public review data",
+      "testLine": 123,
+      "observedLines": [
+        19
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

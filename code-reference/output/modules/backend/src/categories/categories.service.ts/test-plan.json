@@ -1,0 +1,552 @@
+{
+  "file": "backend/src/categories/categories.service.ts",
+  "sourceHash": "41df1cb5db6029a4f341e5df1e8567e19ef8632471f0c24b3ee177575eaa7d8d",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "chooses the next unique slug and returns the public category shape",
+      "testLine": 117,
+      "observedLines": [
+        22,
+        34,
+        44,
+        48,
+        56,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118,
+        121,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "lists categories in creation order with stable optional fields: empty",
+      "testLine": 30,
+      "observedLines": [
+        34,
+        37,
+        40
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "lists categories in creation order with stable optional fields: defaults",
+      "testLine": 30,
+      "observedLines": [
+        22,
+        34,
+        37,
+        40
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "lists categories in creation order with stable optional fields: explicit values",
+      "testLine": 30,
+      "observedLines": [
+        22,
+        34,
+        37,
+        40
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "creates with default or explicitly supplied fields 0",
+      "testLine": 56,
+      "observedLines": [
+        22,
+        34,
+        44,
+        48,
+        56,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "creates with default or explicitly supplied fields 1",
+      "testLine": 56,
+      "observedLines": [
+        22,
+        34,
+        44,
+        48,
+        56,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "updates only supplied fields and permits keeping the current slug 0",
+      "testLine": 84,
+      "observedLines": [
+        22,
+        34,
+        60,
+        62,
+        63,
+        66,
+        69,
+        72,
+        76,
+        77,
+        97,
+        101
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "updates only supplied fields and permits keeping the current slug 1",
+      "testLine": 84,
+      "observedLines": [
+        22,
+        34,
+        60,
+        62,
+        63,
+        64,
+        66,
+        67,
+        69,
+        70,
+        72,
+        73,
+        76,
+        77,
+        97,
+        101,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "updates only supplied fields and permits keeping the current slug 2",
+      "testLine": 84,
+      "observedLines": [
+        22,
+        34,
+        60,
+        62,
+        63,
+        66,
+        67,
+        69,
+        72,
+        76,
+        77,
+        97,
+        101,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "renaming to another category's slug chooses a free suffix",
+      "testLine": 103,
+      "observedLines": [
+        22,
+        34,
+        60,
+        62,
+        63,
+        66,
+        67,
+        69,
+        72,
+        76,
+        77,
+        97,
+        101,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118,
+        121,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "update reports an unknown category before writing",
+      "testLine": 119,
+      "observedLines": [
+        34,
+        60,
+        97,
+        101,
+        102
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "remove reports an unknown category before writing",
+      "testLine": 119,
+      "observedLines": [
+        34,
+        81,
+        97,
+        101,
+        102
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "blocks deletion while 1 listings reference the category",
+      "testLine": 133,
+      "observedLines": [
+        34,
+        81,
+        83,
+        86,
+        87,
+        97,
+        101
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "blocks deletion while 10 listings reference the category",
+      "testLine": 133,
+      "observedLines": [
+        34,
+        81,
+        83,
+        86,
+        87,
+        97,
+        101
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "deletes an unused category and returns null",
+      "testLine": 148,
+      "observedLines": [
+        34,
+        81,
+        83,
+        86,
+        92,
+        93,
+        97,
+        101
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "chooses the next unique slug and returns the public category shape",
+      "testLine": 117,
+      "observedLines": [
+        22,
+        34,
+        44,
+        48,
+        56,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118,
+        121,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "lists categories in creation order with stable optional fields: empty",
+      "testLine": 30,
+      "observedLines": [
+        34,
+        37,
+        40
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "lists categories in creation order with stable optional fields: defaults",
+      "testLine": 30,
+      "observedLines": [
+        22,
+        34,
+        37,
+        40
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "lists categories in creation order with stable optional fields: explicit values",
+      "testLine": 30,
+      "observedLines": [
+        22,
+        34,
+        37,
+        40
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "creates with default or explicitly supplied fields 0",
+      "testLine": 56,
+      "observedLines": [
+        22,
+        34,
+        44,
+        48,
+        56,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "creates with default or explicitly supplied fields 1",
+      "testLine": 56,
+      "observedLines": [
+        22,
+        34,
+        44,
+        48,
+        56,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "updates only supplied fields and permits keeping the current slug 0",
+      "testLine": 84,
+      "observedLines": [
+        22,
+        34,
+        60,
+        62,
+        63,
+        66,
+        69,
+        72,
+        76,
+        77,
+        97,
+        101
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "updates only supplied fields and permits keeping the current slug 1",
+      "testLine": 84,
+      "observedLines": [
+        22,
+        34,
+        60,
+        62,
+        63,
+        64,
+        66,
+        67,
+        69,
+        70,
+        72,
+        73,
+        76,
+        77,
+        97,
+        101,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "updates only supplied fields and permits keeping the current slug 2",
+      "testLine": 84,
+      "observedLines": [
+        22,
+        34,
+        60,
+        62,
+        63,
+        66,
+        67,
+        69,
+        72,
+        76,
+        77,
+        97,
+        101,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "renaming to another category's slug chooses a free suffix",
+      "testLine": 103,
+      "observedLines": [
+        22,
+        34,
+        60,
+        62,
+        63,
+        66,
+        67,
+        69,
+        72,
+        76,
+        77,
+        97,
+        101,
+        108,
+        109,
+        111,
+        112,
+        117,
+        118,
+        121,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "update reports an unknown category before writing",
+      "testLine": 119,
+      "observedLines": [
+        34,
+        60,
+        97,
+        101,
+        102
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "remove reports an unknown category before writing",
+      "testLine": 119,
+      "observedLines": [
+        34,
+        81,
+        97,
+        101,
+        102
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "blocks deletion while 1 listings reference the category",
+      "testLine": 133,
+      "observedLines": [
+        34,
+        81,
+        83,
+        86,
+        87,
+        97,
+        101
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "blocks deletion while 10 listings reference the category",
+      "testLine": 133,
+      "observedLines": [
+        34,
+        81,
+        83,
+        86,
+        87,
+        97,
+        101
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/categories/categories.service.test.cjs",
+      "test": "deletes an unused category and returns null",
+      "testLine": 148,
+      "observedLines": [
+        34,
+        81,
+        83,
+        86,
+        92,
+        93,
+        97,
+        101
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

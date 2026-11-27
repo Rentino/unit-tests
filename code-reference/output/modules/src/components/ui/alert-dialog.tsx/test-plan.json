@@ -1,0 +1,117 @@
+{
+  "file": "src/components/ui/alert-dialog.tsx",
+  "sourceHash": "3c9fdc50defc424ee1ff6bc5477be7085e980b8fb00fbd740472362733a7d7f7",
+  "direct": [],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "changes publication for Film guide and reloads its row",
+      "testLine": 48,
+      "observedLines": [
+        12,
+        18,
+        26,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "changes publication for Lighting guide and reloads its row",
+      "testLine": 48,
+      "observedLines": [
+        12,
+        18,
+        26,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "preserves Film guide when the publication request fails",
+      "testLine": 90,
+      "observedLines": [
+        12,
+        18,
+        26,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "preserves Lighting guide when the publication request fails",
+      "testLine": 90,
+      "observedLines": [
+        12,
+        18,
+        26,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "cancels deletion of Film guide, then recovers from a rejected deletion",
+      "testLine": 118,
+      "observedLines": [
+        12,
+        18,
+        26,
+        35,
+        54,
+        74,
+        90,
+        106,
+        122,
+        154,
+        172
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "cancels deletion of Lighting guide, then recovers from a rejected deletion",
+      "testLine": 118,
+      "observedLines": [
+        12,
+        18,
+        26,
+        35,
+        54,
+        74,
+        90,
+        106,
+        122,
+        154,
+        172
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "resets pagination when the منتشر شده filter is selected",
+      "testLine": 157,
+      "observedLines": [
+        12,
+        18,
+        26,
+        54
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "resets pagination when the پیش‌نویس filter is selected",
+      "testLine": 157,
+      "observedLines": [
+        12,
+        18,
+        26,
+        54
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

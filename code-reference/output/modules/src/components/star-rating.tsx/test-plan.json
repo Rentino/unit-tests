@@ -1,0 +1,167 @@
+{
+  "file": "src/components/star-rating.tsx",
+  "sourceHash": "c06acbb369ed2d265fdf3a3108bdc1da91783d74499b0e1ceb4ddafb10230ec7",
+  "direct": [],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "renders live details with populated related gear and reviews",
+      "testLine": 36,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "renders live details with empty optional collections",
+      "testLine": 36,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a failed listing request",
+      "testLine": 71,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a no matching slug",
+      "testLine": 71,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a invalid list payload",
+      "testLine": 71,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a failed detail request",
+      "testLine": 71,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a invalid detail payload",
+      "testLine": 71,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/home-page-data.test.cjs",
+      "test": "presents a usable catalog after receiving a null row alongside valid gear",
+      "testLine": 31,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/home-page-data.test.cjs",
+      "test": "presents a usable catalog after receiving a null row as the only gear",
+      "testLine": 31,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/home-page-data.test.cjs",
+      "test": "uses the appropriate section-level fallback with unavailable gear",
+      "testLine": 65,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/home-page-data.test.cjs",
+      "test": "uses the appropriate section-level fallback with malformed categories and empty posts",
+      "testLine": 65,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/home-page-data.test.cjs",
+      "test": "uses the appropriate section-level fallback with invalid blog JSON",
+      "testLine": 65,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "requests homepage gear, categories and public posts and renders their response data",
+      "testLine": 34,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "renders bundled gear, categories and blog links if homepage requests fail",
+      "testLine": 67,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "renders the demo listing when gear details are unavailable and returns 404 for unknown slugs",
+      "testLine": 90,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "prefers live gear details over a demo listing with the same slug",
+      "testLine": 101,
+      "observedLines": [
+        6,
+        10
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

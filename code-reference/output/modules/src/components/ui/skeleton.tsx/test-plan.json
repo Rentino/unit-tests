@@ -1,0 +1,835 @@
+{
+  "file": "src/components/ui/skeleton.tsx",
+  "sourceHash": "d3db36d48700f296c6626883866e50fdae13204cbc477e60a090e63211a8f632",
+  "direct": [],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-editor-route.test.cjs",
+      "test": "loads the draft and passes the complete object to the editor",
+      "testLine": 26,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-editor-route.test.cjs",
+      "test": "loads the published post and passes the complete object to the editor",
+      "testLine": 26,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-editor-route.test.cjs",
+      "test": "shows the correct editor error for API error",
+      "testLine": 55,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-editor-route.test.cjs",
+      "test": "shows the correct editor error for connection failure",
+      "testLine": 55,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-editor-route.test.cjs",
+      "test": "shows the correct editor error for empty result",
+      "testLine": 55,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "changes publication for Film guide and reloads its row",
+      "testLine": 48,
+      "observedLines": [
+        7,
+        15,
+        18
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "changes publication for Lighting guide and reloads its row",
+      "testLine": 48,
+      "observedLines": [
+        7,
+        15,
+        18
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "preserves Film guide when the publication request fails",
+      "testLine": 90,
+      "observedLines": [
+        7,
+        15,
+        18
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "preserves Lighting guide when the publication request fails",
+      "testLine": 90,
+      "observedLines": [
+        7,
+        15,
+        18
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "cancels deletion of Film guide, then recovers from a rejected deletion",
+      "testLine": 118,
+      "observedLines": [
+        7,
+        15,
+        18
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "cancels deletion of Lighting guide, then recovers from a rejected deletion",
+      "testLine": 118,
+      "observedLines": [
+        7,
+        15,
+        18
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "resets pagination when the منتشر شده filter is selected",
+      "testLine": 157,
+      "observedLines": [
+        7,
+        15,
+        18
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "resets pagination when the پیش‌نویس filter is selected",
+      "testLine": 157,
+      "observedLines": [
+        7,
+        15,
+        18
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/gear-errors.test.cjs",
+      "test": "shows a load error and restores the list on retry 0",
+      "testLine": 38,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/gear-errors.test.cjs",
+      "test": "shows a load error and restores the list on retry 1",
+      "testLine": 38,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/gear-errors.test.cjs",
+      "test": "shows a load error and restores the list on retry 2",
+      "testLine": 38,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/gear-errors.test.cjs",
+      "test": "reports a rejected visibility update and restores the row after reload 0",
+      "testLine": 56,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/gear-errors.test.cjs",
+      "test": "reports a rejected visibility update and restores the row after reload 1",
+      "testLine": 56,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/gear-errors.test.cjs",
+      "test": "reports a rejected visibility update and restores the row after reload 2",
+      "testLine": 56,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/gear-errors.test.cjs",
+      "test": "changes only the targeted row from isActive=false",
+      "testLine": 75,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/gear-errors.test.cjs",
+      "test": "changes only the targeted row from isActive=true",
+      "testLine": 75,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/gear-errors.test.cjs",
+      "test": "shows the empty-list state without pagination metadata 0",
+      "testLine": 94,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/gear-errors.test.cjs",
+      "test": "shows the empty-list state without pagination metadata 1",
+      "testLine": 94,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "finds the requested rental in a direct array",
+      "testLine": 44,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "finds the requested rental in a envelope",
+      "testLine": 44,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "finds the requested rental in a nested envelope",
+      "testLine": 44,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "shows the matching local rental when the backend fails",
+      "testLine": 55,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "follows the redirect URL supplied in the direct response",
+      "testLine": 72,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "follows the redirect URL supplied in the envelope",
+      "testLine": 72,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/checkout.test.cjs",
+      "test": "reports a missing payment redirect URL",
+      "testLine": 97,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "renders the summary, chart and four most recent rows from primary fields",
+      "testLine": 50,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "renders the summary, chart and four most recent rows from alternate fields",
+      "testLine": 50,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "renders the summary, chart and four most recent rows from primary fields when both are present",
+      "testLine": 50,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "renders an empty dashboard after loading 0",
+      "testLine": 84,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "renders an empty dashboard after loading 1",
+      "testLine": 84,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "shows the demo dashboard after missing data",
+      "testLine": 107,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "shows the demo dashboard after null data",
+      "testLine": 107,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "shows the demo dashboard after request failure",
+      "testLine": 107,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboards.test.cjs",
+      "test": "renders fixture values in the provider overview when the API is offline",
+      "testLine": 88,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboards.test.cjs",
+      "test": "handles the admin blog's pending response and empty posts array",
+      "testLine": 108,
+      "observedLines": [
+        7,
+        15,
+        18
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboards.test.cjs",
+      "test": "toggles listing visibility and fetches the next admin gear page",
+      "testLine": 122,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear-listing.test.cjs",
+      "test": "reads data envelopes, paginates six listings, and resets the page on search",
+      "testLine": 52,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear-listing.test.cjs",
+      "test": "filters by category and Rial price, sorts results and clears empty filters",
+      "testLine": 74,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear-listing.test.cjs",
+      "test": "renders bundled gear when the backend is unavailable",
+      "testLine": 111,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "uses demo gear and categories after no response",
+      "testLine": 41,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "uses demo gear and categories after missing array",
+      "testLine": 41,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "uses demo gear and categories after invalid array",
+      "testLine": 41,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "retains live listings after a null category result",
+      "testLine": 60,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "retains live listings after a invalid category result",
+      "testLine": 60,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "resets to the first page and orders listings by price-asc",
+      "testLine": 76,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "resets to the first page and orders listings by rating",
+      "testLine": 76,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "renders provided or fallback stock, image and brand data 0",
+      "testLine": 49,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "renders provided or fallback stock, image and brand data 1",
+      "testLine": 49,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "offers to add a first listing for an empty inventory 0",
+      "testLine": 74,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "offers to add a first listing for an empty inventory 1",
+      "testLine": 74,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "shows demo inventory if listing fetch fails 0",
+      "testLine": 88,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "shows demo inventory if listing fetch fails 1",
+      "testLine": 88,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "keeps the item on cancellation and removes it after a successful confirmation",
+      "testLine": 97,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "keeps the item and confirmation available after a failed delete 0",
+      "testLine": 112,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "keeps the item and confirmation available after a failed delete 1",
+      "testLine": 112,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/order-response.test.cjs",
+      "test": "renders provider orders from a direct array response",
+      "testLine": 42,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/order-response.test.cjs",
+      "test": "renders provider orders from a envelope response",
+      "testLine": 42,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/order-response.test.cjs",
+      "test": "renders provider orders from a nested orders response",
+      "testLine": 42,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/order-response.test.cjs",
+      "test": "renders provider orders from a nested rentals response",
+      "testLine": 42,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/order-response.test.cjs",
+      "test": "renders provider orders from a top-level orders response",
+      "testLine": 42,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/order-response.test.cjs",
+      "test": "renders provider orders from a top-level rentals response",
+      "testLine": 42,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/order-response.test.cjs",
+      "test": "prefers the explicit gear title in a provider order",
+      "testLine": 57,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-errors.test.cjs",
+      "test": "handles payment creation failure and resumes on a second click 0",
+      "testLine": 47,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-errors.test.cjs",
+      "test": "handles payment creation failure and resumes on a second click 1",
+      "testLine": 47,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-errors.test.cjs",
+      "test": "handles payment creation failure and resumes on a second click 2",
+      "testLine": 47,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-errors.test.cjs",
+      "test": "reports an unavailable non-demo rental when loading fails 0",
+      "testLine": 67,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-errors.test.cjs",
+      "test": "reports an unavailable non-demo rental when loading fails 1",
+      "testLine": 67,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "summarizes a rental with one named item with an image and requires a payment choice",
+      "testLine": 62,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "summarizes a rental with two named items and requires a payment choice",
+      "testLine": 62,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "summarizes a rental with no items and requires a payment choice",
+      "testLine": 62,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "summarizes a rental with an unnamed item and requires a payment choice",
+      "testLine": 62,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "uses the demo by ID and then reaches the Next not-found boundary for no matching ID",
+      "testLine": 93,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "uses the demo by ID and then reaches the Next not-found boundary for malformed nested data",
+      "testLine": 93,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "keeps checkout available after receiving a null payload instead of a redirect",
+      "testLine": 110,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "keeps checkout available after receiving a string payload instead of a redirect",
+      "testLine": 110,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/checkout-summary.test.cjs",
+      "test": "keeps checkout available after receiving a null nested data instead of a redirect",
+      "testLine": 110,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/provider-actions.test.cjs",
+      "test": "advances a PLACED order via the تأیید action",
+      "testLine": 49,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/provider-actions.test.cjs",
+      "test": "advances a PAID order via the ثبت تحویل action",
+      "testLine": 49,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/provider-actions.test.cjs",
+      "test": "advances a PICKED_UP order via the ثبت بازگشت action",
+      "testLine": 49,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/provider-actions.test.cjs",
+      "test": "keeps placed status and supports retry when advancement fails 0",
+      "testLine": 67,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/provider-actions.test.cjs",
+      "test": "keeps placed status and supports retry when advancement fails 1",
+      "testLine": 67,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/provider-actions.test.cjs",
+      "test": "shows an empty state for an empty list",
+      "testLine": 89,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/provider-actions.test.cjs",
+      "test": "shows an empty state for an unsupported list",
+      "testLine": 89,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/provider-actions.test.cjs",
+      "test": "shows demo orders when the list request fails 0",
+      "testLine": 98,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/orders/provider-actions.test.cjs",
+      "test": "shows demo orders when the list request fails 1",
+      "testLine": 98,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

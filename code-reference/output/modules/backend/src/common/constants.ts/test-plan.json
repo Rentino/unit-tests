@@ -1,0 +1,14 @@
+{
+  "file": "backend/src/common/constants.ts",
+  "sourceHash": "e10cd92d8f742240e2703040afbf3b653efd620b9a78f711a809c0cb92f2a56f",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/bootstrap.test.cjs",
+      "test": "bootstraps an unversioned health route, credentialed CORS, a whitelist pipe and cookie auth docs",
+      "testLine": 30,
+      "observedLines": [],
+      "expectedFailure": false
+    }
+  ],
+  "observed": []
+}

@@ -1,0 +1,300 @@
+{
+  "file": "src/app/blog/[slug]/page.tsx",
+  "sourceHash": "79c58c63c8f0335731ae86614f6f420eea8173f773023b500022e9d444d9fe3f",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "renders an article with details and encodes its slug in the fetch",
+      "testLine": 73,
+      "observedLines": [
+        33,
+        34,
+        41,
+        51,
+        53,
+        65,
+        67,
+        70,
+        73,
+        87,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "renders an article without body or metadata and encodes its slug in the fetch",
+      "testLine": 73,
+      "observedLines": [
+        33,
+        34,
+        41,
+        51,
+        53,
+        65,
+        67,
+        70,
+        73,
+        87,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "uses the demo slug and signals not found for an unknown slug after 404",
+      "testLine": 97,
+      "observedLines": [
+        33,
+        34,
+        41,
+        42,
+        43,
+        65,
+        67,
+        70,
+        73,
+        87,
+        88,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "uses the demo slug and signals not found for an unknown slug after missing article data",
+      "testLine": 97,
+      "observedLines": [
+        33,
+        34,
+        41,
+        51,
+        53,
+        65,
+        67,
+        70,
+        73,
+        87,
+        88,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "uses the demo slug and signals not found for an unknown slug after invalid JSON",
+      "testLine": 97,
+      "observedLines": [
+        33,
+        34,
+        41,
+        51,
+        55,
+        56,
+        65,
+        67,
+        70,
+        73,
+        87,
+        88,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "uses the demo slug and signals not found for an unknown slug after network failure",
+      "testLine": 97,
+      "observedLines": [
+        33,
+        34,
+        55,
+        56,
+        65,
+        67,
+        70,
+        73,
+        87,
+        88,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "renders bundled blog posts in the index and slug route when the API is unavailable",
+      "testLine": 75,
+      "observedLines": [
+        33,
+        34,
+        41,
+        42,
+        46,
+        48,
+        65,
+        67,
+        70,
+        73,
+        87,
+        88,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "renders an article with details and encodes its slug in the fetch",
+      "testLine": 73,
+      "observedLines": [
+        33,
+        34,
+        41,
+        51,
+        53,
+        65,
+        67,
+        70,
+        73,
+        87,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "renders an article without body or metadata and encodes its slug in the fetch",
+      "testLine": 73,
+      "observedLines": [
+        33,
+        34,
+        41,
+        51,
+        53,
+        65,
+        67,
+        70,
+        73,
+        87,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "uses the demo slug and signals not found for an unknown slug after 404",
+      "testLine": 97,
+      "observedLines": [
+        33,
+        34,
+        41,
+        42,
+        43,
+        65,
+        67,
+        70,
+        73,
+        87,
+        88,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "uses the demo slug and signals not found for an unknown slug after missing article data",
+      "testLine": 97,
+      "observedLines": [
+        33,
+        34,
+        41,
+        51,
+        53,
+        65,
+        67,
+        70,
+        73,
+        87,
+        88,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "uses the demo slug and signals not found for an unknown slug after invalid JSON",
+      "testLine": 97,
+      "observedLines": [
+        33,
+        34,
+        41,
+        51,
+        55,
+        56,
+        65,
+        67,
+        70,
+        73,
+        87,
+        88,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/blog-page-responses.test.cjs",
+      "test": "uses the demo slug and signals not found for an unknown slug after network failure",
+      "testLine": 97,
+      "observedLines": [
+        33,
+        34,
+        55,
+        56,
+        65,
+        67,
+        70,
+        73,
+        87,
+        88,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "renders bundled blog posts in the index and slug route when the API is unavailable",
+      "testLine": 75,
+      "observedLines": [
+        33,
+        34,
+        41,
+        42,
+        46,
+        48,
+        65,
+        67,
+        70,
+        73,
+        87,
+        88,
+        91,
+        93
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

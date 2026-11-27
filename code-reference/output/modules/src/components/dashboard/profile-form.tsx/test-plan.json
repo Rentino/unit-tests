@@ -1,0 +1,388 @@
+{
+  "file": "src/components/dashboard/profile-form.tsx",
+  "sourceHash": "edf47ba5e488db55597c365ef149af3ca286ad5b60ac1b6aaeff2780471895f3",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms.test.cjs",
+      "test": "waits for auth, then synchronizes editable profile fields when the user changes",
+      "testLine": 148,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        99,
+        100,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "saves a trimmed name and conditionally includes avatar ",
+      "testLine": 43,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        62,
+        66,
+        70,
+        74,
+        76,
+        78,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "saves a trimmed name and conditionally includes avatar https://example.test/avatar.jpg",
+      "testLine": 43,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        62,
+        66,
+        70,
+        71,
+        74,
+        76,
+        78,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "validates name X and avatar  before calling the server",
+      "testLine": 67,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "validates name Valid Name and avatar invalid-image before calling the server",
+      "testLine": 67,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the user edits and lets them retry after a failed update 0",
+      "testLine": 82,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        62,
+        66,
+        70,
+        74,
+        76,
+        78,
+        83,
+        85,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the user edits and lets them retry after a failed update 1",
+      "testLine": 82,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        62,
+        66,
+        70,
+        74,
+        76,
+        78,
+        83,
+        85,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the user edits and lets them retry after a failed update 2",
+      "testLine": 82,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        62,
+        66,
+        70,
+        74,
+        76,
+        78,
+        83,
+        85,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the editable form absent when authentication has no user",
+      "testLine": 103,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        58,
+        59,
+        99,
+        100
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms.test.cjs",
+      "test": "waits for auth, then synchronizes editable profile fields when the user changes",
+      "testLine": 148,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        99,
+        100,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "saves a trimmed name and conditionally includes avatar ",
+      "testLine": 43,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        62,
+        66,
+        70,
+        74,
+        76,
+        78,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "saves a trimmed name and conditionally includes avatar https://example.test/avatar.jpg",
+      "testLine": 43,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        62,
+        66,
+        70,
+        71,
+        74,
+        76,
+        78,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "validates name X and avatar  before calling the server",
+      "testLine": 67,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "validates name Valid Name and avatar invalid-image before calling the server",
+      "testLine": 67,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the user edits and lets them retry after a failed update 0",
+      "testLine": 82,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        62,
+        66,
+        70,
+        74,
+        76,
+        78,
+        83,
+        85,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the user edits and lets them retry after a failed update 1",
+      "testLine": 82,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        62,
+        66,
+        70,
+        74,
+        76,
+        78,
+        83,
+        85,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the user edits and lets them retry after a failed update 2",
+      "testLine": 82,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        52,
+        58,
+        59,
+        62,
+        66,
+        70,
+        74,
+        76,
+        78,
+        83,
+        85,
+        99,
+        138
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the editable form absent when authentication has no user",
+      "testLine": 103,
+      "observedLines": [
+        31,
+        39,
+        49,
+        50,
+        58,
+        59,
+        99,
+        100
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

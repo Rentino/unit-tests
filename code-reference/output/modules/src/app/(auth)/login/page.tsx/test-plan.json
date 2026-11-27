@@ -1,0 +1,748 @@
+{
+  "file": "src/app/(auth)/login/page.tsx",
+  "sourceHash": "cb8a61906c2501692120190380e7c9faa3b21f52dd5913a8fc64cae8e140cc20",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=null and role=CUSTOMER",
+      "testLine": 79,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        51,
+        53,
+        54,
+        56,
+        58,
+        60,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=/gear/camera and role=PROVIDER",
+      "testLine": 79,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        51,
+        53,
+        54,
+        56,
+        58,
+        60,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=https://example.test/path and role=ADMIN",
+      "testLine": 79,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        51,
+        53,
+        54,
+        56,
+        58,
+        60,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "shows the password-login error and permits a corrected retry: ApiRequestError: Incorrect password\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\browser\\auth\\login-page.test.cjs:98:4)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34) {\n  status: 401,\n  errors: undefined\n}",
+      "testLine": 97,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        51,
+        53,
+        54,
+        56,
+        58,
+        60,
+        65,
+        69,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "shows the password-login error and permits a corrected retry: TypeError: Network error\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\browser\\auth\\login-page.test.cjs:100:5)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 97,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        51,
+        53,
+        54,
+        56,
+        58,
+        60,
+        65,
+        69,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "rejects invalid form inputs locally 0",
+      "testLine": 118,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "rejects invalid form inputs locally 1",
+      "testLine": 118,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button مشتری sets role CUSTOMER and navigates",
+      "testLine": 132,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        78,
+        80,
+        82,
+        84,
+        86,
+        125,
+        225
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button تأمین‌کننده sets role PROVIDER and navigates",
+      "testLine": 132,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        78,
+        80,
+        82,
+        84,
+        86,
+        125,
+        234
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button مدیر sets role ADMIN and navigates",
+      "testLine": 132,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        78,
+        80,
+        82,
+        84,
+        86,
+        125,
+        243
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "passes a Google credential and honors next=null",
+      "testLine": 147,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        96,
+        98,
+        99,
+        101,
+        103,
+        105,
+        125,
+        264,
+        274
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "passes a Google credential and honors next=/gear/another",
+      "testLine": 147,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        96,
+        98,
+        99,
+        101,
+        103,
+        105,
+        125,
+        264,
+        274
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "reports a widget error for Google without credential",
+      "testLine": 158,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        125,
+        264,
+        266,
+        268,
+        269,
+        271
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "reports a widget error for Google widget failed",
+      "testLine": 158,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        125,
+        277,
+        279,
+        280
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 0",
+      "testLine": 172,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        96,
+        98,
+        99,
+        110,
+        116,
+        117,
+        125,
+        264,
+        274
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 1",
+      "testLine": 172,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        96,
+        98,
+        99,
+        110,
+        116,
+        117,
+        125,
+        264,
+        274
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 2",
+      "testLine": 172,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        96,
+        98,
+        99,
+        110,
+        116,
+        117,
+        125,
+        264,
+        274
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "hides the Google widget when no client ID is configured",
+      "testLine": 185,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        125
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=null and role=CUSTOMER",
+      "testLine": 79,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        51,
+        53,
+        54,
+        56,
+        58,
+        60,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=/gear/camera and role=PROVIDER",
+      "testLine": 79,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        51,
+        53,
+        54,
+        56,
+        58,
+        60,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=https://example.test/path and role=ADMIN",
+      "testLine": 79,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        51,
+        53,
+        54,
+        56,
+        58,
+        60,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "shows the password-login error and permits a corrected retry: ApiRequestError: Incorrect password\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\browser\\auth\\login-page.test.cjs:98:4)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34) {\n  status: 401,\n  errors: undefined\n}",
+      "testLine": 97,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        51,
+        53,
+        54,
+        56,
+        58,
+        60,
+        65,
+        69,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "shows the password-login error and permits a corrected retry: TypeError: Network error\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\browser\\auth\\login-page.test.cjs:100:5)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 97,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        51,
+        53,
+        54,
+        56,
+        58,
+        60,
+        65,
+        69,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "rejects invalid form inputs locally 0",
+      "testLine": 118,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "rejects invalid form inputs locally 1",
+      "testLine": 118,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        125
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button مشتری sets role CUSTOMER and navigates",
+      "testLine": 132,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        78,
+        80,
+        82,
+        84,
+        86,
+        125,
+        225
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button تأمین‌کننده sets role PROVIDER and navigates",
+      "testLine": 132,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        78,
+        80,
+        82,
+        84,
+        86,
+        125,
+        234
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button مدیر sets role ADMIN and navigates",
+      "testLine": 132,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        78,
+        80,
+        82,
+        84,
+        86,
+        125,
+        243
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "passes a Google credential and honors next=null",
+      "testLine": 147,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        96,
+        98,
+        99,
+        101,
+        103,
+        105,
+        125,
+        264,
+        274
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "passes a Google credential and honors next=/gear/another",
+      "testLine": 147,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        96,
+        98,
+        99,
+        101,
+        103,
+        105,
+        125,
+        264,
+        274
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "reports a widget error for Google without credential",
+      "testLine": 158,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        125,
+        264,
+        266,
+        268,
+        269,
+        271
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "reports a widget error for Google widget failed",
+      "testLine": 158,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        125,
+        277,
+        279,
+        280
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 0",
+      "testLine": 172,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        96,
+        98,
+        99,
+        110,
+        116,
+        117,
+        125,
+        264,
+        274
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 1",
+      "testLine": 172,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        96,
+        98,
+        99,
+        110,
+        116,
+        117,
+        125,
+        264,
+        274
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 2",
+      "testLine": 172,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        96,
+        98,
+        99,
+        110,
+        116,
+        117,
+        125,
+        264,
+        274
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "hides the Google widget when no client ID is configured",
+      "testLine": 185,
+      "observedLines": [
+        23,
+        31,
+        33,
+        34,
+        36,
+        42,
+        125
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "file": "backend/src/common/decorators/response-message.decorator.ts",
+  "sourceHash": "268b6c9ccf1bb5b8015d1c02a7e7527f5e75fa26c5f78af4a28d01b09c2a74cf",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "wraps ordinary and paginated results, honors custom messages, and passes raw responses through",
+      "testLine": 178,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "wraps ordinary and paginated results, honors custom messages, and passes raw responses through",
+      "testLine": 178,
+      "observedLines": [
+        7
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

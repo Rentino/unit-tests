@@ -1,0 +1,196 @@
+{
+  "file": "src/components/ui/pagination-controls.tsx",
+  "sourceHash": "f1c0ca9d3cfdb893b537ce6fbafafe96f63d3b68ea50733172382cb4f2b0db43",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "hides navigation when there are 0 pages",
+      "testLine": 8,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "hides navigation when there are 1 pages",
+      "testLine": 8,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "renders and navigates from page 1 of 10",
+      "testLine": 18,
+      "observedLines": [
+        16,
+        18,
+        19,
+        22,
+        37,
+        44,
+        55
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "renders and navigates from page 5 of 10",
+      "testLine": 18,
+      "observedLines": [
+        16,
+        18,
+        19,
+        22,
+        31,
+        37,
+        44,
+        55
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "renders and navigates from page 10 of 10",
+      "testLine": 18,
+      "observedLines": [
+        16,
+        18,
+        19,
+        22,
+        31,
+        37,
+        44
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "renders and navigates from page 2 of 3",
+      "testLine": 18,
+      "observedLines": [
+        16,
+        18,
+        19,
+        22,
+        31,
+        37,
+        44,
+        55
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "resets pagination when the منتشر شده filter is selected",
+      "testLine": 157,
+      "observedLines": [
+        16,
+        18,
+        19,
+        22,
+        37,
+        55
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-list.test.cjs",
+      "test": "resets pagination when the پیش‌نویس filter is selected",
+      "testLine": 157,
+      "observedLines": [
+        16,
+        18,
+        19,
+        22,
+        37,
+        55
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "hides navigation when there are 0 pages",
+      "testLine": 8,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "hides navigation when there are 1 pages",
+      "testLine": 8,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "renders and navigates from page 1 of 10",
+      "testLine": 18,
+      "observedLines": [
+        16,
+        18,
+        19,
+        22,
+        37,
+        44,
+        55
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "renders and navigates from page 5 of 10",
+      "testLine": 18,
+      "observedLines": [
+        16,
+        18,
+        19,
+        22,
+        31,
+        37,
+        44,
+        55
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "renders and navigates from page 10 of 10",
+      "testLine": 18,
+      "observedLines": [
+        16,
+        18,
+        19,
+        22,
+        31,
+        37,
+        44
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/ui/pagination-controls.test.cjs",
+      "test": "renders and navigates from page 2 of 3",
+      "testLine": 18,
+      "observedLines": [
+        16,
+        18,
+        19,
+        22,
+        31,
+        37,
+        44,
+        55
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

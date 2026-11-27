@@ -1,0 +1,196 @@
+{
+  "file": "src/components/dashboard/stat-card.tsx",
+  "sourceHash": "7c752cf091b332693f754b53db4aef8d8cf653c4fd501d669af092fef40aed0c",
+  "direct": [],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/customer-overview.test.cjs",
+      "test": "counts active rentals, selects the earliest upcoming one, and filters order actions",
+      "testLine": 32,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/customer-overview.test.cjs",
+      "test": "shows no upcoming date and an empty active tab with only a PLACED rental",
+      "testLine": 144,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/customer-overview.test.cjs",
+      "test": "shows no upcoming date and an empty active tab with only a RETURNED rental",
+      "testLine": 144,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/customer-overview.test.cjs",
+      "test": "uses rental and payment fixtures for empty arrays",
+      "testLine": 174,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/customer-overview.test.cjs",
+      "test": "uses rental and payment fixtures for missing data",
+      "testLine": 174,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/customer-overview.test.cjs",
+      "test": "uses rental and payment fixtures for invalid data",
+      "testLine": 174,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/customer-overview.test.cjs",
+      "test": "falls back on both tables when /rentals?limit=100 rejects",
+      "testLine": 186,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/customer-overview.test.cjs",
+      "test": "falls back on both tables when /payments?limit=100 rejects",
+      "testLine": 186,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "renders the summary, chart and four most recent rows from primary fields",
+      "testLine": 50,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "renders the summary, chart and four most recent rows from alternate fields",
+      "testLine": 50,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "renders the summary, chart and four most recent rows from primary fields when both are present",
+      "testLine": 50,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "renders an empty dashboard after loading 0",
+      "testLine": 84,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "renders an empty dashboard after loading 1",
+      "testLine": 84,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "shows the demo dashboard after missing data",
+      "testLine": 107,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "shows the demo dashboard after null data",
+      "testLine": 107,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboard/provider-overview.test.cjs",
+      "test": "shows the demo dashboard after request failure",
+      "testLine": 107,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboards.test.cjs",
+      "test": "uses dashboard data from the response envelope and applies RTL and semantic colors to the chart",
+      "testLine": 64,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboards.test.cjs",
+      "test": "derives dashboard totals from demo orders and demo users when the API fails",
+      "testLine": 81,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboards.test.cjs",
+      "test": "renders fixture values in the provider overview when the API is offline",
+      "testLine": 88,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboards.test.cjs",
+      "test": "renders fixture values in the customer overview rentals when the API is offline",
+      "testLine": 88,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboards.test.cjs",
+      "test": "renders fixture values in the customer overview payments when the API is offline",
+      "testLine": 88,
+      "observedLines": [
+        16
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

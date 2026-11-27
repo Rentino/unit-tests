@@ -1,0 +1,116 @@
+{
+  "file": "backend/src/health/health.controller.ts",
+  "sourceHash": "07df29317c0c6fe21870f499523c83a5f8429a19db7b9c3ff1b1e9e6969d5b13",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/health/health.controller.test.cjs",
+      "test": "reports healthy on a successful database probe 0",
+      "testLine": 7,
+      "observedLines": [
+        9,
+        15,
+        16,
+        17,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/health/health.controller.test.cjs",
+      "test": "reports healthy on a successful database probe 1",
+      "testLine": 7,
+      "observedLines": [
+        9,
+        15,
+        16,
+        17,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/health/health.controller.test.cjs",
+      "test": "degrades gracefully for Error: Connection refused\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\backend\\health\\health.controller.test.cjs:25:12)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 25,
+      "observedLines": [
+        9,
+        15,
+        16,
+        17,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/health/health.controller.test.cjs",
+      "test": "degrades gracefully for Error: Timeout\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\backend\\health\\health.controller.test.cjs:25:45)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 25,
+      "observedLines": [
+        9,
+        15,
+        16,
+        17,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/health/health.controller.test.cjs",
+      "test": "reports healthy on a successful database probe 0",
+      "testLine": 7,
+      "observedLines": [
+        9,
+        15,
+        16,
+        17,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/health/health.controller.test.cjs",
+      "test": "reports healthy on a successful database probe 1",
+      "testLine": 7,
+      "observedLines": [
+        9,
+        15,
+        16,
+        17,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/health/health.controller.test.cjs",
+      "test": "degrades gracefully for Error: Connection refused\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\backend\\health\\health.controller.test.cjs:25:12)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 25,
+      "observedLines": [
+        9,
+        15,
+        16,
+        17,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/health/health.controller.test.cjs",
+      "test": "degrades gracefully for Error: Timeout\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\backend\\health\\health.controller.test.cjs:25:45)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 25,
+      "observedLines": [
+        9,
+        15,
+        16,
+        17,
+        19,
+        22
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

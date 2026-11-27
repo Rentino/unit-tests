@@ -1,0 +1,978 @@
+{
+  "file": "src/lib/api.ts",
+  "sourceHash": "edd01d070e7b1efa7ec94831c75dd6cb69f003717a9d7f9c139b464d2e9144f0",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/api.test.cjs",
+      "test": "refreshes an expired access token and retries with the original options",
+      "testLine": 8,
+      "observedLines": [
+        42,
+        43,
+        44,
+        45,
+        53,
+        57,
+        62,
+        70,
+        72,
+        84,
+        86,
+        91,
+        92,
+        94,
+        95,
+        99,
+        117,
+        128
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/api.test.cjs",
+      "test": "shares a single refresh among concurrent expired requests",
+      "testLine": 36,
+      "observedLines": [
+        42,
+        43,
+        44,
+        45,
+        53,
+        57,
+        62,
+        70,
+        72,
+        84,
+        86,
+        91,
+        92,
+        94,
+        95,
+        99,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/api.test.cjs",
+      "test": "surfaces the authentication error if refresh fails",
+      "testLine": 60,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        42,
+        43,
+        44,
+        45,
+        53,
+        57,
+        62,
+        70,
+        72,
+        84,
+        86,
+        91,
+        92,
+        94,
+        99,
+        100,
+        108,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/api.test.cjs",
+      "test": "returns the backend's field-level validation errors to the caller",
+      "testLine": 74,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        128
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "get forwards GET, request options, and the appropriate JSON body",
+      "testLine": 7,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "delete forwards DELETE, request options, and the appropriate JSON body",
+      "testLine": 7,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        149
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "put forwards PUT, request options, and the appropriate JSON body",
+      "testLine": 7,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        135
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "patch forwards PATCH, request options, and the appropriate JSON body",
+      "testLine": 7,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        142
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "post forwards POST, request options, and the appropriate JSON body",
+      "testLine": 7,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        128
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "uses validation details for the client error",
+      "testLine": 41,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        102,
+        108,
+        135
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "uses multiple fields for the client error",
+      "testLine": 41,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        135
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "uses server message for the client error",
+      "testLine": 41,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        135
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "uses empty JSON for the client error",
+      "testLine": 41,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        135
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "returns null for empty 204",
+      "testLine": 73,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "returns null for plain text OK",
+      "testLine": 73,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "returns null for malformed JSON OK",
+      "testLine": 73,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        87,
+        91,
+        99,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "assigns a fallback error to a non-JSON error",
+      "testLine": 90,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "assigns a fallback error to a malformed JSON error",
+      "testLine": 90,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        87,
+        91,
+        99,
+        100,
+        108,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "a direct refresh 401 does not start an additional refresh",
+      "testLine": 109,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        128
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "an unsuccessful retried request does not refresh again",
+      "testLine": 117,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        42,
+        43,
+        44,
+        45,
+        53,
+        57,
+        62,
+        70,
+        72,
+        84,
+        86,
+        91,
+        92,
+        94,
+        95,
+        99,
+        100,
+        108,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "network failure during refresh keeps the original response and allows a later refresh",
+      "testLine": 132,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        42,
+        43,
+        44,
+        45,
+        53,
+        55,
+        57,
+        62,
+        70,
+        72,
+        84,
+        86,
+        91,
+        92,
+        94,
+        95,
+        99,
+        100,
+        108,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "initial fetch rejection propagates without refresh: TypeError: Service unavailable\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\node\\api\\error-handling.test.cjs:151:3)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 150,
+      "observedLines": [
+        70,
+        72,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "initial fetch rejection propagates without refresh: DOMException [AbortError]: Request aborted\n    at new DOMException (node:internal/per_context/domexception:76:18)\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\node\\api\\error-handling.test.cjs:152:3)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 150,
+      "observedLines": [
+        70,
+        72,
+        122
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/api.test.cjs",
+      "test": "refreshes an expired access token and retries with the original options",
+      "testLine": 8,
+      "observedLines": [
+        42,
+        43,
+        44,
+        45,
+        53,
+        57,
+        62,
+        70,
+        72,
+        84,
+        86,
+        91,
+        92,
+        94,
+        95,
+        99,
+        117,
+        128
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/api.test.cjs",
+      "test": "shares a single refresh among concurrent expired requests",
+      "testLine": 36,
+      "observedLines": [
+        42,
+        43,
+        44,
+        45,
+        53,
+        57,
+        62,
+        70,
+        72,
+        84,
+        86,
+        91,
+        92,
+        94,
+        95,
+        99,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/api.test.cjs",
+      "test": "surfaces the authentication error if refresh fails",
+      "testLine": 60,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        42,
+        43,
+        44,
+        45,
+        53,
+        57,
+        62,
+        70,
+        72,
+        84,
+        86,
+        91,
+        92,
+        94,
+        99,
+        100,
+        108,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/api.test.cjs",
+      "test": "returns the backend's field-level validation errors to the caller",
+      "testLine": 74,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        128
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/blog-editor-route.test.cjs",
+      "test": "shows the correct editor error for API error",
+      "testLine": 55,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/hooks/use-api.test.cjs",
+      "test": "useApi ignores a stale reject after the path changes",
+      "testLine": 111,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/hooks/use-api.test.cjs",
+      "test": "useApiList ignores a stale reject after the path changes",
+      "testLine": 111,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "get forwards GET, request options, and the appropriate JSON body",
+      "testLine": 7,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "delete forwards DELETE, request options, and the appropriate JSON body",
+      "testLine": 7,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        149
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "put forwards PUT, request options, and the appropriate JSON body",
+      "testLine": 7,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        135
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "patch forwards PATCH, request options, and the appropriate JSON body",
+      "testLine": 7,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        142
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "post forwards POST, request options, and the appropriate JSON body",
+      "testLine": 7,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        128
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "uses validation details for the client error",
+      "testLine": 41,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        102,
+        108,
+        135
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "uses multiple fields for the client error",
+      "testLine": 41,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        135
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "uses server message for the client error",
+      "testLine": 41,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        135
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "uses empty JSON for the client error",
+      "testLine": 41,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        135
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "returns null for empty 204",
+      "testLine": 73,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "returns null for plain text OK",
+      "testLine": 73,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "returns null for malformed JSON OK",
+      "testLine": 73,
+      "observedLines": [
+        70,
+        72,
+        84,
+        86,
+        87,
+        91,
+        99,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "assigns a fallback error to a non-JSON error",
+      "testLine": 90,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "assigns a fallback error to a malformed JSON error",
+      "testLine": 90,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        87,
+        91,
+        99,
+        100,
+        108,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "a direct refresh 401 does not start an additional refresh",
+      "testLine": 109,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        70,
+        72,
+        84,
+        86,
+        91,
+        99,
+        100,
+        108,
+        128
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "an unsuccessful retried request does not refresh again",
+      "testLine": 117,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        42,
+        43,
+        44,
+        45,
+        53,
+        57,
+        62,
+        70,
+        72,
+        84,
+        86,
+        91,
+        92,
+        94,
+        95,
+        99,
+        100,
+        108,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "network failure during refresh keeps the original response and allows a later refresh",
+      "testLine": 132,
+      "observedLines": [
+        27,
+        28,
+        29,
+        30,
+        42,
+        43,
+        44,
+        45,
+        53,
+        55,
+        57,
+        62,
+        70,
+        72,
+        84,
+        86,
+        91,
+        92,
+        94,
+        95,
+        99,
+        100,
+        108,
+        117,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "initial fetch rejection propagates without refresh: TypeError: Service unavailable\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\node\\api\\error-handling.test.cjs:151:3)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 150,
+      "observedLines": [
+        70,
+        72,
+        122
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/api/error-handling.test.cjs",
+      "test": "initial fetch rejection propagates without refresh: DOMException [AbortError]: Request aborted\n    at new DOMException (node:internal/per_context/domexception:76:18)\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\node\\api\\error-handling.test.cjs:152:3)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 150,
+      "observedLines": [
+        70,
+        72,
+        122
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+  "file": "src/components/ui/label.tsx",
+  "sourceHash": "ee9cc6409cde28932130f651d105c398831fdc70b831e1359d15d25c99037f59",
+  "direct": [],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "keeps an editable dialog open when post fails 0",
+      "testLine": 39,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "keeps an editable dialog open when put fails 1",
+      "testLine": 39,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "keeps an editable dialog open when post fails 2",
+      "testLine": 39,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "keeps an editable dialog open when put fails 3",
+      "testLine": 39,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/admin/category-errors.test.cjs",
+      "test": "rejects a name that only contains spaces",
+      "testLine": 67,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=null and role=CUSTOMER",
+      "testLine": 79,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=/gear/camera and role=PROVIDER",
+      "testLine": 79,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "password login navigates using next=https://example.test/path and role=ADMIN",
+      "testLine": 79,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "shows the password-login error and permits a corrected retry: ApiRequestError: Incorrect password\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\browser\\auth\\login-page.test.cjs:98:4)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34) {\n  status: 401,\n  errors: undefined\n}",
+      "testLine": 97,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "shows the password-login error and permits a corrected retry: TypeError: Network error\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\browser\\auth\\login-page.test.cjs:100:5)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 97,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "rejects invalid form inputs locally 0",
+      "testLine": 118,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "rejects invalid form inputs locally 1",
+      "testLine": 118,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button مشتری sets role CUSTOMER and navigates",
+      "testLine": 132,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button تأمین‌کننده sets role PROVIDER and navigates",
+      "testLine": 132,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "demo button مدیر sets role ADMIN and navigates",
+      "testLine": 132,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "passes a Google credential and honors next=null",
+      "testLine": 147,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "passes a Google credential and honors next=/gear/another",
+      "testLine": 147,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "reports a widget error for Google without credential",
+      "testLine": 158,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "reports a widget error for Google widget failed",
+      "testLine": 158,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 0",
+      "testLine": 172,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 1",
+      "testLine": 172,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "handles Google exchange failure 2",
+      "testLine": 172,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/login-page.test.cjs",
+      "test": "hides the Google widget when no client ID is configured",
+      "testLine": 185,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/register-page.test.cjs",
+      "test": "registers the selected مشتری role",
+      "testLine": 51,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/register-page.test.cjs",
+      "test": "registers the selected تأمین‌کننده role",
+      "testLine": 51,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/register-page.test.cjs",
+      "test": "shows validation errors for invalid inputs 0",
+      "testLine": 68,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/register-page.test.cjs",
+      "test": "shows validation errors for invalid inputs 1",
+      "testLine": 68,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/register-page.test.cjs",
+      "test": "shows validation errors for invalid inputs 2",
+      "testLine": 68,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/register-page.test.cjs",
+      "test": "shows validation errors for invalid inputs 3",
+      "testLine": 68,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/register-page.test.cjs",
+      "test": "shows API and connection failures, then clears the error on retry 0",
+      "testLine": 94,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/auth/register-page.test.cjs",
+      "test": "shows API and connection failures, then clears the error on retry 1",
+      "testLine": 94,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "edits a category using the server response",
+      "testLine": 53,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "edits a category using the empty response",
+      "testLine": 53,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "creates a category and handles a returned category",
+      "testLine": 75,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/categories.test.cjs",
+      "test": "creates a category and handles a unexpected response",
+      "testLine": 75,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms.test.cjs",
+      "test": "loads blog categories from the data envelope and saves an edited draft without publishing",
+      "testLine": 47,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms.test.cjs",
+      "test": "persists an existing post before requesting publication",
+      "testLine": 62,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms.test.cjs",
+      "test": "publishes a new post with the ID returned in the backend envelope",
+      "testLine": 75,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": true
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms.test.cjs",
+      "test": "loads the gear form category options and preserves the current listing selection",
+      "testLine": 103,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms.test.cjs",
+      "test": "updates listing images and sends the edited listing with its specifications",
+      "testLine": 114,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms.test.cjs",
+      "test": "waits for auth, then synchronizes editable profile fields when the user changes",
+      "testLine": 148,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "recovers from a failed category request 0",
+      "testLine": 51,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "recovers from a failed category request 1",
+      "testLine": 51,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "leaves draft values intact and enables retry after a save error 0",
+      "testLine": 62,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "leaves draft values intact and enables retry after a save error 1",
+      "testLine": 62,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "reports failures while saving and leaves the publish control enabled 0",
+      "testLine": 82,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "reports failures while publishing and leaves the publish control enabled 1",
+      "testLine": 82,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "reports failures while publishing and leaves the publish control enabled 2",
+      "testLine": 82,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "prevents publication when the title is invalid 0",
+      "testLine": 106,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "prevents publication when the title is invalid 1",
+      "testLine": 106,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "saves a new draft with optional cover ",
+      "testLine": 117,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/blog-form-errors.test.cjs",
+      "test": "saves a new draft with optional cover https://example.test/cover.png",
+      "testLine": 117,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/contact-page.test.cjs",
+      "test": "shows the pending and confirmation states for a rental question",
+      "testLine": 40,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/contact-page.test.cjs",
+      "test": "shows the pending and confirmation states for minimum name and message length",
+      "testLine": 40,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/contact-page.test.cjs",
+      "test": "shows the name validation error and allows correction",
+      "testLine": 61,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/contact-page.test.cjs",
+      "test": "shows the email validation error and allows correction",
+      "testLine": 61,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/contact-page.test.cjs",
+      "test": "shows the message validation error and allows correction",
+      "testLine": 61,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/gear-form-errors.test.cjs",
+      "test": "adds a listing with stock 0 and canonical payload types",
+      "testLine": 72,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/gear-form-errors.test.cjs",
+      "test": "adds a listing with stock 4 and canonical payload types",
+      "testLine": 72,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/gear-form-errors.test.cjs",
+      "test": "shows the category loading failure and blocks a valid selection 0",
+      "testLine": 93,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/gear-form-errors.test.cjs",
+      "test": "shows the category loading failure and blocks a valid selection 1",
+      "testLine": 93,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/gear-form-errors.test.cjs",
+      "test": "shows a submission failure and stays on the form, editing=false 0",
+      "testLine": 110,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/gear-form-errors.test.cjs",
+      "test": "shows a submission failure and stays on the form, editing=true 1",
+      "testLine": 110,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/gear-form-errors.test.cjs",
+      "test": "shows a submission failure and stays on the form, editing=true 2",
+      "testLine": 110,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/gear-form-errors.test.cjs",
+      "test": "cancel returns to the previous route without writing",
+      "testLine": 132,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "saves a trimmed name and conditionally includes avatar ",
+      "testLine": 43,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "saves a trimmed name and conditionally includes avatar https://example.test/avatar.jpg",
+      "testLine": 43,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "validates name X and avatar  before calling the server",
+      "testLine": 67,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "validates name Valid Name and avatar invalid-image before calling the server",
+      "testLine": 67,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the user edits and lets them retry after a failed update 0",
+      "testLine": 82,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the user edits and lets them retry after a failed update 1",
+      "testLine": 82,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/forms/profile-form.test.cjs",
+      "test": "keeps the user edits and lets them retry after a failed update 2",
+      "testLine": 82,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "blocks submission for RENTED gear with otherwise valid dates",
+      "testLine": 51,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "blocks submission for MAINTENANCE gear with otherwise valid dates",
+      "testLine": 51,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "requires a return date after the start (2030-10-10)",
+      "testLine": 62,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "requires a return date after the start (2030-10-09)",
+      "testLine": 62,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "moving the start past an existing return clears the return field",
+      "testLine": 75,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "a guest with valid dates is sent to sign in without creating a rental",
+      "testLine": 87,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "submits 2030-10-11 for 1 days and shows the matching total",
+      "testLine": 97,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "submits 2030-10-14 for 4 days and shows the matching total",
+      "testLine": 97,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "reports a failed booking and permits retry: ApiRequestError: Date just booked\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\browser\\gear\\rent-now-card.test.cjs:121:4)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34) {\n  status: 409,\n  errors: undefined\n}",
+      "testLine": 120,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "reports a failed booking and permits retry: Error: Offline\n    at Object.<anonymous> (D:\\openaiProjects\\retino2\\comment-unit-tests\\frontend\\browser\\gear\\rent-now-card.test.cjs:122:4)\n    at Runtime._execModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1439:24)\n    at Runtime._loadModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:1022:12)\n    at Runtime.requireModule (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runtime\\build\\index.js:882:12)\n    at jestAdapter (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-circus\\build\\legacy-code-todo-rewrite\\jestAdapter.js:77:13)\n    at runTestInternal (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:367:16)\n    at runTest (D:\\openaiProjects\\retino2\\backend\\node_modules\\jest-runner\\build\\runTest.js:444:34)",
+      "testLine": 120,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/rent-now-card.test.cjs",
+      "test": "prevents a second submission while the first one is pending",
+      "testLine": 140,
+      "observedLines": [
+        10
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

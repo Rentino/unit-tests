@@ -1,0 +1,14 @@
+{
+  "file": "src/lib/category-icons.tsx",
+  "sourceHash": "7560afe0bd6c798c7b60cca96d1fbae8d57b1022c7e1547598e010b898d59f32",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/format.test.cjs",
+      "test": "resolves demo category slugs and preserves legacy photo-gear icons",
+      "testLine": 75,
+      "observedLines": [],
+      "expectedFailure": false
+    }
+  ],
+  "observed": []
+}

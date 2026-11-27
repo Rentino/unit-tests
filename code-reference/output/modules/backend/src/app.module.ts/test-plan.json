@@ -1,0 +1,26 @@
+{
+  "file": "backend/src/app.module.ts",
+  "sourceHash": "94f66c3c6258d1593fb599a683e8127cd280fb7e01e197c01c34daf4a504bf9b",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/bootstrap.test.cjs",
+      "test": "registers a global JWT module with the access signing key",
+      "testLine": 16,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/bootstrap.test.cjs",
+      "test": "registers a global JWT module with the access signing key",
+      "testLine": 16,
+      "observedLines": [
+        28
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

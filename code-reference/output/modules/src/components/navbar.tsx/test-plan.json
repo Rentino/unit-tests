@@ -1,0 +1,378 @@
+{
+  "file": "src/components/navbar.tsx",
+  "sourceHash": "27b17d1cc9f809d09f37e028aee28e93dbffb7c0c984c21859d4d5ef62ff12bc",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "shows ورود on desktop and in the open mobile menu for guests",
+      "testLine": 35,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        161,
+        172
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "shows شروع کنید on desktop and in the open mobile menu for guests",
+      "testLine": 35,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        161,
+        172
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "offers the CUSTOMER role links and closes mobile navigation after a link click",
+      "testLine": 63,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        55,
+        56,
+        59,
+        72,
+        161,
+        172,
+        175
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "offers the PROVIDER role links and closes mobile navigation after a link click",
+      "testLine": 63,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        55,
+        56,
+        59,
+        72,
+        161,
+        172,
+        175
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "offers the ADMIN role links and closes mobile navigation after a link click",
+      "testLine": 63,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        55,
+        56,
+        59,
+        72,
+        161,
+        172,
+        185
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme null and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        97
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"corrupted\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        97
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"light\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        97
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"dark\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        97
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "shows ورود on desktop and in the open mobile menu for guests",
+      "testLine": 35,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        161,
+        172
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "shows شروع کنید on desktop and in the open mobile menu for guests",
+      "testLine": 35,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        161,
+        172
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "offers the CUSTOMER role links and closes mobile navigation after a link click",
+      "testLine": 63,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        55,
+        56,
+        59,
+        72,
+        161,
+        172,
+        175
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "offers the PROVIDER role links and closes mobile navigation after a link click",
+      "testLine": 63,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        55,
+        56,
+        59,
+        72,
+        161,
+        172,
+        175
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "offers the ADMIN role links and closes mobile navigation after a link click",
+      "testLine": 63,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        55,
+        56,
+        59,
+        72,
+        161,
+        172,
+        185
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme null and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        97
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"corrupted\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        97
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"light\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        97
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/navigation/navbar.test.cjs",
+      "test": "initializes from saved theme \"dark\" and applies the next theme",
+      "testLine": 99,
+      "observedLines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        59,
+        72,
+        97
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

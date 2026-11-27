@@ -1,0 +1,158 @@
+{
+  "file": "backend/src/common/pipes/validation-exception.factory.ts",
+  "sourceHash": "e199f24fde81cd87d9f10eeb6d481c3811b53c6389a75e8781877fff44cb7b55",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "returns nested field validation errors in the HTTP error envelope",
+      "testLine": 213,
+      "observedLines": [
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        27,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common/error-envelope.test.cjs",
+      "test": "returns a generic validation message when constraints are absent 0",
+      "testLine": 73,
+      "observedLines": [
+        10,
+        12,
+        13,
+        27,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common/error-envelope.test.cjs",
+      "test": "returns a generic validation message when constraints are absent 1",
+      "testLine": 73,
+      "observedLines": [
+        10,
+        12,
+        13,
+        14,
+        15,
+        21,
+        22,
+        27,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common/error-envelope.test.cjs",
+      "test": "merges constraints for a repeated field and nests child paths",
+      "testLine": 85,
+      "observedLines": [
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        27,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/bootstrap.test.cjs",
+      "test": "bootstraps an unversioned health route, credentialed CORS, a whitelist pipe and cookie auth docs",
+      "testLine": 30,
+      "observedLines": [
+        1,
+        9
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "returns nested field validation errors in the HTTP error envelope",
+      "testLine": 213,
+      "observedLines": [
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        27,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common/error-envelope.test.cjs",
+      "test": "returns a generic validation message when constraints are absent 0",
+      "testLine": 73,
+      "observedLines": [
+        10,
+        12,
+        13,
+        27,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common/error-envelope.test.cjs",
+      "test": "returns a generic validation message when constraints are absent 1",
+      "testLine": 73,
+      "observedLines": [
+        10,
+        12,
+        13,
+        14,
+        15,
+        21,
+        22,
+        27,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common/error-envelope.test.cjs",
+      "test": "merges constraints for a repeated field and nests child paths",
+      "testLine": 85,
+      "observedLines": [
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        27,
+        29,
+        30
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

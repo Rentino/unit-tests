@@ -1,0 +1,564 @@
+{
+  "file": "backend/src/auth/auth.service.ts",
+  "sourceHash": "f3ce8aa18bb849ff77c327b99bfb9fc9b99a610c2efa532ecb3cd7fbe6e8f39e",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/auth.test.cjs",
+      "test": "rotates the presented refresh token and returns new tokens and a public user",
+      "testLine": 62,
+      "observedLines": [
+        24,
+        25,
+        76,
+        77,
+        78,
+        81,
+        83,
+        84,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "register normalizes input and issues a session for CUSTOMER",
+      "testLine": 28,
+      "observedLines": [
+        24,
+        25,
+        29,
+        31,
+        32,
+        36,
+        40,
+        44,
+        45
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "register normalizes input and issues a session for PROVIDER",
+      "testLine": 28,
+      "observedLines": [
+        24,
+        25,
+        29,
+        31,
+        32,
+        36,
+        40,
+        44,
+        45
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "register refuses a duplicate email before hashing or issuing tokens",
+      "testLine": 61,
+      "observedLines": [
+        24,
+        25,
+        29,
+        31,
+        32,
+        33
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login accepts a valid account for   CUSTOMER@EXAMPLE.TEST ",
+      "testLine": 71,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        56,
+        58,
+        59,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login accepts a valid account for customer@example.test",
+      "testLine": 71,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        56,
+        58,
+        59,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login rejects unknown email without issuing a session",
+      "testLine": 89,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        53
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login rejects wrong password without issuing a session",
+      "testLine": 89,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        53
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login rejects suspended account with correct password without issuing a session",
+      "testLine": 89,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        56,
+        92,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login rejects suspended account with wrong password without issuing a session",
+      "testLine": 89,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        53
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "getProfile rejects missing or suspended users (0)",
+      "testLine": 118,
+      "observedLines": [
+        24,
+        25,
+        63,
+        64,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "getProfile rejects missing or suspended users (1)",
+      "testLine": 118,
+      "observedLines": [
+        24,
+        25,
+        63,
+        64,
+        67,
+        92,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "refresh rejects missing or suspended users (2)",
+      "testLine": 118,
+      "observedLines": [
+        24,
+        25,
+        76,
+        77,
+        78,
+        79
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "refresh rejects missing or suspended users (3)",
+      "testLine": 118,
+      "observedLines": [
+        24,
+        25,
+        76,
+        77,
+        78,
+        81,
+        92,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "getProfile returns public fields with avatar null",
+      "testLine": 138,
+      "observedLines": [
+        24,
+        25,
+        63,
+        64,
+        67,
+        68,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "getProfile returns public fields with avatar /avatar.jpg",
+      "testLine": 138,
+      "observedLines": [
+        24,
+        25,
+        63,
+        64,
+        67,
+        68,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "refresh propagates a token rejection without looking up a user",
+      "testLine": 153,
+      "observedLines": [
+        24,
+        25,
+        76
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "logout delegates revocation with presented",
+      "testLine": 162,
+      "observedLines": [
+        24,
+        25,
+        88
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "logout delegates revocation with undefined",
+      "testLine": 162,
+      "observedLines": [
+        24,
+        25,
+        88
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/auth.test.cjs",
+      "test": "rotates the presented refresh token and returns new tokens and a public user",
+      "testLine": 62,
+      "observedLines": [
+        24,
+        25,
+        76,
+        77,
+        78,
+        81,
+        83,
+        84,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "register normalizes input and issues a session for CUSTOMER",
+      "testLine": 28,
+      "observedLines": [
+        24,
+        25,
+        29,
+        31,
+        32,
+        36,
+        40,
+        44,
+        45
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "register normalizes input and issues a session for PROVIDER",
+      "testLine": 28,
+      "observedLines": [
+        24,
+        25,
+        29,
+        31,
+        32,
+        36,
+        40,
+        44,
+        45
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "register refuses a duplicate email before hashing or issuing tokens",
+      "testLine": 61,
+      "observedLines": [
+        24,
+        25,
+        29,
+        31,
+        32,
+        33
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login accepts a valid account for   CUSTOMER@EXAMPLE.TEST ",
+      "testLine": 71,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        56,
+        58,
+        59,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login accepts a valid account for customer@example.test",
+      "testLine": 71,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        56,
+        58,
+        59,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login rejects unknown email without issuing a session",
+      "testLine": 89,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        53
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login rejects wrong password without issuing a session",
+      "testLine": 89,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        53
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login rejects suspended account with correct password without issuing a session",
+      "testLine": 89,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        56,
+        92,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "login rejects suspended account with wrong password without issuing a session",
+      "testLine": 89,
+      "observedLines": [
+        24,
+        25,
+        49,
+        50,
+        52,
+        53
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "getProfile rejects missing or suspended users (0)",
+      "testLine": 118,
+      "observedLines": [
+        24,
+        25,
+        63,
+        64,
+        65
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "getProfile rejects missing or suspended users (1)",
+      "testLine": 118,
+      "observedLines": [
+        24,
+        25,
+        63,
+        64,
+        67,
+        92,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "refresh rejects missing or suspended users (2)",
+      "testLine": 118,
+      "observedLines": [
+        24,
+        25,
+        76,
+        77,
+        78,
+        79
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "refresh rejects missing or suspended users (3)",
+      "testLine": 118,
+      "observedLines": [
+        24,
+        25,
+        76,
+        77,
+        78,
+        81,
+        92,
+        93
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "getProfile returns public fields with avatar null",
+      "testLine": 138,
+      "observedLines": [
+        24,
+        25,
+        63,
+        64,
+        67,
+        68,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "getProfile returns public fields with avatar /avatar.jpg",
+      "testLine": 138,
+      "observedLines": [
+        24,
+        25,
+        63,
+        64,
+        67,
+        68,
+        92
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "refresh propagates a token rejection without looking up a user",
+      "testLine": 153,
+      "observedLines": [
+        24,
+        25,
+        76
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "logout delegates revocation with presented",
+      "testLine": 162,
+      "observedLines": [
+        24,
+        25,
+        88
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth/auth.service.test.cjs",
+      "test": "logout delegates revocation with undefined",
+      "testLine": 162,
+      "observedLines": [
+        24,
+        25,
+        88
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

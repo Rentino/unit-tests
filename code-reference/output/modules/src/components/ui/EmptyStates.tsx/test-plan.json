@@ -1,0 +1,16 @@
+{
+  "file": "src/components/ui/EmptyStates.tsx",
+  "sourceHash": "196b7640bb9632875675307ab9a97d6e7046ec8b336b7f8acaaf546336f17ae5",
+  "direct": [],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/frontend/browser/dashboards.test.cjs",
+      "test": "handles the admin blog's pending response and empty posts array",
+      "testLine": 108,
+      "observedLines": [
+        17
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

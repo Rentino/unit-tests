@@ -1,0 +1,89 @@
+{
+  "file": "backend/src/common/utils/uuid.ts",
+  "sourceHash": "def19d81dc2fe55ff39f392e5ae9d6fca22107370d7c9b929a6bbd134263f093",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "only sends UUID-shaped identifiers to UUID filters",
+      "testLine": 98,
+      "observedLines": [
+        6
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "only sends UUID-shaped identifiers to UUID filters",
+      "testLine": 98,
+      "observedLines": [
+        6
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "resolves the category identifier cameras",
+      "testLine": 118,
+      "observedLines": [
+        6
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "resolves the category identifier 96e18c02-4fdf-4b71-8bce-6a104d021a04",
+      "testLine": 118,
+      "observedLines": [
+        6
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "returns an empty page without querying gear for an unknown category",
+      "testLine": 133,
+      "observedLines": [
+        6
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "looks up canon-r6 and includes related gear and public reviews",
+      "testLine": 162,
+      "observedLines": [
+        6
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "looks up 96e18c02-4fdf-4b71-8bce-6a104d021a04 and includes related gear and public reviews",
+      "testLine": 162,
+      "observedLines": [
+        6
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "rejects a missing detail before loading relations",
+      "testLine": 194,
+      "observedLines": [
+        6
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.service.test.cjs",
+      "test": "rejects a archived detail before loading relations",
+      "testLine": 194,
+      "observedLines": [
+        6
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

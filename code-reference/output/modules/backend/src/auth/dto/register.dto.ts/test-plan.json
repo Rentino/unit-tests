@@ -1,0 +1,63 @@
+{
+  "file": "backend/src/auth/dto/register.dto.ts",
+  "sourceHash": "7b260fbdca741bb4062a5cfea9796e2a47e2538d3c147b37adcae457a0cede5e",
+  "direct": [
+    {
+      "suite": "backend/src/auth/dto/register.dto.spec.ts",
+      "test": "RegisterDto accepts a well-formed customer or provider registration",
+      "testLine": 18,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "backend/src/auth/dto/register.dto.spec.ts",
+      "test": "RegisterDto refuses a client that tries to register as ADMIN",
+      "testLine": 18,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "backend/src/auth/dto/register.dto.spec.ts",
+      "test": "RegisterDto refuses an unknown role",
+      "testLine": 25,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "backend/src/auth/dto/register.dto.spec.ts",
+      "test": "RegisterDto requires a strong enough password",
+      "testLine": 35,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "backend/src/auth/dto/register.dto.spec.ts",
+      "test": "RegisterDto requires a valid email and a non-trivial name",
+      "testLine": 47,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth.test.cjs",
+      "test": "validates public registration as CUSTOMER",
+      "testLine": 25,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth.test.cjs",
+      "test": "validates public registration as PROVIDER",
+      "testLine": 25,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/auth.test.cjs",
+      "test": "validates public registration as ADMIN",
+      "testLine": 25,
+      "observedLines": [],
+      "expectedFailure": false
+    }
+  ],
+  "observed": []
+}

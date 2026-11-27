@@ -1,0 +1,246 @@
+{
+  "file": "src/lib/gear.ts",
+  "sourceHash": "5ad2358bdb6bd80e10b7391b954e435e1252b6deb1b8f22355bc192f9baf667f",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "serializes gear for the public frontend without provider email and flattens specifications",
+      "testLine": 27,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/catalog.test.cjs",
+      "test": "serializes gear for the public frontend without provider email and flattens specifications",
+      "testLine": 27,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear-listing.test.cjs",
+      "test": "reads data envelopes, paginates six listings, and resets the page on search",
+      "testLine": 52,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear-listing.test.cjs",
+      "test": "filters by category and Rial price, sorts results and clears empty filters",
+      "testLine": 74,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "retains live listings after a null category result",
+      "testLine": 60,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "retains live listings after a invalid category result",
+      "testLine": 60,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "resets to the first page and orders listings by price-asc",
+      "testLine": 76,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/catalog-responses.test.cjs",
+      "test": "resets to the first page and orders listings by rating",
+      "testLine": 76,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-edit.test.cjs",
+      "test": "edits API gear live only when its ID matches",
+      "testLine": 24,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-edit.test.cjs",
+      "test": "edits API gear same as a demo listing when its ID matches",
+      "testLine": 24,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "renders provided or fallback stock, image and brand data 0",
+      "testLine": 49,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "renders provided or fallback stock, image and brand data 1",
+      "testLine": 49,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "keeps the item on cancellation and removes it after a successful confirmation",
+      "testLine": 97,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "keeps the item and confirmation available after a failed delete 0",
+      "testLine": 112,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/browser/gear/provider-inventory.test.cjs",
+      "test": "keeps the item and confirmation available after a failed delete 1",
+      "testLine": 112,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "renders live details with populated related gear and reviews",
+      "testLine": 36,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "renders live details with empty optional collections",
+      "testLine": 36,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/gear-page-responses.test.cjs",
+      "test": "uses the bundled listing after a invalid detail payload",
+      "testLine": 71,
+      "observedLines": [
+        25
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/home-page-data.test.cjs",
+      "test": "presents a usable catalog after receiving a null row alongside valid gear",
+      "testLine": 31,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/home-page-data.test.cjs",
+      "test": "presents a usable catalog after receiving a null row as the only gear",
+      "testLine": 31,
+      "observedLines": [
+        25
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/home-page-data.test.cjs",
+      "test": "uses the appropriate section-level fallback with malformed categories and empty posts",
+      "testLine": 65,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/node/routes/home-page-data.test.cjs",
+      "test": "uses the appropriate section-level fallback with invalid blog JSON",
+      "testLine": 65,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "requests homepage gear, categories and public posts and renders their response data",
+      "testLine": 34,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/frontend/server-pages.test.cjs",
+      "test": "prefers live gear details over a demo listing with the same slug",
+      "testLine": 101,
+      "observedLines": [
+        25,
+        26
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

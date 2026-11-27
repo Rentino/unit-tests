@@ -1,0 +1,758 @@
+{
+  "file": "backend/src/gear/dto/gear.dto.ts",
+  "sourceHash": "05109a760b11c3077669a2467619f5d224b8fe0c10e50942585f1a4e9bebc87a",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "accepts a basic listing and converts numeric fields",
+      "testLine": 19,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "accepts a out of stock and converts numeric fields",
+      "testLine": 19,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects name under the \"x\" input rule 0",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects name under the \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\" input rule 1",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects description under the false input rule 2",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects description under the \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\" input rule 3",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects categoryId under the \"cameras\" input rule 4",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects brand under the \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\" input rule 5",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects images under the \"camera.jpg\" input rule 6",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects images under the [42] input rule 7",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects pricePerDay under the \"2.5\" input rule 8",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects pricePerDay under the \"0\" input rule 9",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects stock under the \"2.4\" input rule 10",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects stock under the \"-1\" input rule 11",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects specifications under the [] input rule 12",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "accepts partial provider changes 0",
+      "testLine": 66,
+      "observedLines": [
+        53
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "accepts partial provider changes 1",
+      "testLine": 66,
+      "observedLines": [
+        53,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "accepts partial provider changes 2",
+      "testLine": 66,
+      "observedLines": [
+        53,
+        56
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "validates the admin visibility value true",
+      "testLine": 73,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "validates the admin visibility value false",
+      "testLine": 73,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "validates the admin visibility value undefined",
+      "testLine": 73,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "validates the admin visibility value \"false\"",
+      "testLine": 73,
+      "observedLines": [],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "transforms a gear query with defaults",
+      "testLine": 85,
+      "observedLines": [
+        88,
+        95,
+        154,
+        158
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "transforms a gear query with search takes precedence",
+      "testLine": 85,
+      "observedLines": [
+        85,
+        88,
+        92,
+        95,
+        121,
+        128,
+        149,
+        154,
+        158
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "transforms a gear query with search alias and string flag",
+      "testLine": 85,
+      "observedLines": [
+        88,
+        95,
+        149,
+        158
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "transforms a gear query with false flag",
+      "testLine": 85,
+      "observedLines": [
+        88,
+        95,
+        149
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "transforms a gear query with unsupported flag spelling",
+      "testLine": 85,
+      "observedLines": [
+        88,
+        95,
+        149
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid page query input",
+      "testLine": 135,
+      "observedLines": [
+        85,
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid limit query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        92,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid minPrice query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95,
+        121
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid maxPrice query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95,
+        128
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid category query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid brand query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid q query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid search query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid providerId query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid sort query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "accepts a basic listing and converts numeric fields",
+      "testLine": 19,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "accepts a out of stock and converts numeric fields",
+      "testLine": 19,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects name under the \"x\" input rule 0",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects name under the \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\" input rule 1",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects description under the false input rule 2",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects description under the \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\" input rule 3",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects categoryId under the \"cameras\" input rule 4",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects brand under the \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\" input rule 5",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects images under the \"camera.jpg\" input rule 6",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects images under the [42] input rule 7",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects pricePerDay under the \"2.5\" input rule 8",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects pricePerDay under the \"0\" input rule 9",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects stock under the \"2.4\" input rule 10",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects stock under the \"-1\" input rule 11",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects specifications under the [] input rule 12",
+      "testLine": 43,
+      "observedLines": [
+        53,
+        56,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "accepts partial provider changes 0",
+      "testLine": 66,
+      "observedLines": [
+        53
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "accepts partial provider changes 1",
+      "testLine": 66,
+      "observedLines": [
+        53,
+        62
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "accepts partial provider changes 2",
+      "testLine": 66,
+      "observedLines": [
+        53,
+        56
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "transforms a gear query with defaults",
+      "testLine": 85,
+      "observedLines": [
+        88,
+        95,
+        154,
+        158
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "transforms a gear query with search takes precedence",
+      "testLine": 85,
+      "observedLines": [
+        85,
+        88,
+        92,
+        95,
+        121,
+        128,
+        149,
+        154,
+        158
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "transforms a gear query with search alias and string flag",
+      "testLine": 85,
+      "observedLines": [
+        88,
+        95,
+        149,
+        158
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "transforms a gear query with false flag",
+      "testLine": 85,
+      "observedLines": [
+        88,
+        95,
+        149
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "transforms a gear query with unsupported flag spelling",
+      "testLine": 85,
+      "observedLines": [
+        88,
+        95,
+        149
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid page query input",
+      "testLine": 135,
+      "observedLines": [
+        85,
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid limit query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        92,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid minPrice query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95,
+        121
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid maxPrice query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95,
+        128
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid category query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid brand query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid q query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid search query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid providerId query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/gear/gear.dto.test.cjs",
+      "test": "rejects invalid sort query input",
+      "testLine": 135,
+      "observedLines": [
+        88,
+        95
+      ],
+      "expectedFailure": false
+    }
+  ]
+}

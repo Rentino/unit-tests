@@ -1,0 +1,52 @@
+{
+  "file": "backend/src/common/decorators/current-user.decorator.ts",
+  "sourceHash": "906b5aa4eef0b8212dc7bce27aaa30f4918c0e944749bf4c7d06b0c61c858a0e",
+  "direct": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "authenticates from the cookie and attaches the current user",
+      "testLine": 275,
+      "observedLines": [
+        14,
+        15,
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "authenticates from the bearer header and attaches the current user",
+      "testLine": 275,
+      "observedLines": [
+        14,
+        15,
+        16
+      ],
+      "expectedFailure": false
+    }
+  ],
+  "observed": [
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "authenticates from the cookie and attaches the current user",
+      "testLine": 275,
+      "observedLines": [
+        14,
+        15,
+        16
+      ],
+      "expectedFailure": false
+    },
+    {
+      "suite": "comment-unit-tests/backend/common.test.cjs",
+      "test": "authenticates from the bearer header and attaches the current user",
+      "testLine": 275,
+      "observedLines": [
+        14,
+        15,
+        16
+      ],
+      "expectedFailure": false
+    }
+  ]
+}
